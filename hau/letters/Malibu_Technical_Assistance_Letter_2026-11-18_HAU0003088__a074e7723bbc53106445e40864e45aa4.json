@@ -1,0 +1,21 @@
+{
+  "task": "CSTASK0027949",
+  "case_number": "HAU0003088",
+  "letter_date": "2026-11-18",
+  "jurisdiction": "Malibu",
+  "letter_type": "Technical Assistance Letter",
+  "housing_laws": "Duplexes and Urban Lot Splits (SB 9 of 2021)",
+  "statutes": "66411.7(n)",
+  "n_statutes": "1",
+  "keywords": "CCC | LCP | coastal",
+  "n_keywords": "3",
+  "copy": "PDF",
+  "letter_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/a074e7723bbc53106445e40864e45aa4",
+  "hcd_letter": "Malibu Technical Assistance Letter 11/18/2026",
+  "housing_law": "Duplexes and Urban Lot Splits (SB 9 of 2021)",
+  "source_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/a074e7723bbc53106445e40864e45aa4",
+  "fetched_from": "dashboard_link",
+  "pdf_bytes": 190892,
+  "text_chars": 9926,
+  "text_empty": false
+}

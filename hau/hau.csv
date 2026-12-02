@@ -1,8 +1,10 @@
 case_number,letter_date,jurisdiction,housing_law,letter_type,hcd_letter,task,letter_url
 ADU0009271,2026-11-25,Sausalito,Accessory Dwelling Unit Law,Technical Assistance Letter,Contact HCD for a copy of the Sausalito Technical Assistance Letter 11/25/2026,CSTASK0028011,
 HAU0004054,2026-11-25,Arcadia,Housing Element Law,Letter of Inquiry,Contact HCD for a copy of the Arcadia Letter of Inquiry 11/25/2026,CSTASK0027999,
+HAU0003642,2026-11-24,Campbell,"Density Bonus Law, Affirmatively Further Fair Housing, Housing Element Law",Technical Assistance Letter,Contact HCD for a copy of the Campbell Technical Assistance Letter 11/24/2026,CSTASK0028017,
+ADU0007044,2026-11-23,Milpitas,Accessory Dwelling Unit Law,Ordinance Findings Letter,Contact HCD for a copy of the Milpitas Ordinance Findings Letter 11/23/2026,CSTASK0028021,
 HAU0003819,2026-11-19,Scotts Valley,Affordable Housing and High Road Jobs Act (AB 2011 of 2022),Technical Assistance Letter,Contact HCD for a copy of the Scotts Valley Technical Assistance Letter 11/19/2026,CSTASK0027965,
-HAU0003088,2026-11-18,Malibu,Duplexes and Urban Lot Splits (SB 9 of 2021),Technical Assistance Letter,Contact HCD for a copy of the Malibu Technical Assistance Letter 11/18/2026,CSTASK0027949,
+HAU0003088,2026-11-18,Malibu,Duplexes and Urban Lot Splits (SB 9 of 2021),Technical Assistance Letter,Malibu Technical Assistance Letter 11/18/2026,CSTASK0027949,https://calhcd.service-now.com/api/cdohm/public_attachment/a074e7723bbc53106445e40864e45aa4
 ADU0009403,2026-11-17,Upland,Accessory Dwelling Unit Law,Technical Assistance Letter - Substantially Compliant Ordinance,Contact HCD for a copy of the Upland Technical Assistance Letter - Substantially Compliant Ordinance 11/17/2026,CSTASK0027937,
 HAU0004011,2026-11-10,Windsor,Housing Element Law,Letter of Inquiry,Windsor Letter of Inquiry 11/10/2026,CSTASK0027866,https://calhcd.service-now.com/api/cdohm/public_attachment/d07ebec147ec971088b9fbbfe16d438a
 HAU0003223,2026-11-04,Tracy,Housing Accountability Act,Technical Assistance Letter,Tracy Technical Assistance Letter 11/04/2026,CSTASK0027762,https://calhcd.service-now.com/api/cdohm/public_attachment/3f6957923ba853106445e40864e45aab

@@ -23,34 +23,35 @@ affirmatively furthering fair housing,Affirmatively furthering fair housing,auto
 moratorium,Moratorium,auto,8
 AB 2011,AB 2011,auto,7
 findings of denial,Findings of denial,auto,7
+Ordinance,Ordinance,auto,7
 ordinance review,Ordinance review,auto,7
 rezone,Rezone,auto,7
 SB 79,SB 79,auto,7
 SB 9,SB 9,auto,7
+Concession,Concession,auto,6
 group homes,Group homes,auto,6
 housing accountability act,Housing Accountability Act,auto,6
 major transit stop,Major transit stop,auto,6
 notice of violation,Notice of violation,auto,6
-Ordinance,Ordinance,auto,6
 SB 35,SB 35,auto,6
 SDBL,Density bonus,auto,6
 urban lot split,Urban lot split,auto,6
 VHFHSZ,VHFHSZ,auto,6
+AFFH,Affirmatively furthering fair housing,auto,5
 ballot measure,Ballot measure,auto,5
 CEQA,CEQA,auto,5
-Concession,Concession,auto,5
 easement,Easement,auto,5
 fillmore,Fillmore,auto,5
 floor area ratio,Floor area ratio,auto,5
 HAA,Housing Accountability Act,auto,5
 height,Height,auto,5
 housing element programs,Housing element program,auto,5
+JADU,JADU,auto,5
 letter of inquiry,Letter of inquiry,auto,5
 SB 79 Ordinance,SB 79 Ordinance,auto,5
 Sprinklers,Sprinklers,auto,5
 use by right,Use by right,auto,5
 90 day rule,90 day rule,auto,4
-AFFH,Affirmatively furthering fair housing,auto,4
 concessions,Concession,auto,4
 Deed Restrictions,Deed restriction,auto,4
 denial,Denial,auto,4
@@ -60,7 +61,6 @@ Housing Crisis Act,Housing Crisis Act,auto,4
 housing development project,Housing development project,auto,4
 housing element rezone,Housing element rezone,auto,4
 inclusionary zoning,Inclusionary zoning,auto,4
-JADU,JADU,auto,4
 Letter of Support,Letter of Support,auto,4
 setbacks,Setback,auto,4
 Size,Size,auto,4
@@ -84,6 +84,7 @@ displacement,Displacement,auto,3
 ED1,ED1,auto,3
 emergency shelters,Emergency shelter,auto,3
 Enforcement Authority,Enforcement Authority,auto,3
+fair housing,Fair housing,auto,3
 Front Setbacks,Front setback,auto,3
 HAA Findings of Denial,Findings of denial,auto,3
 Housing Crisis Act of 2019,Housing Crisis Act,auto,3
@@ -146,6 +147,7 @@ compliance,Compliance,auto,2
 corrective action,Corrective action,auto,2
 courtyards,Courtyards,auto,2
 criminal history,Criminal history,auto,2
+denial of concession,Denial of concession,auto,2
 density,Density,auto,2
 density bonus calculation,Density bonus calculation,auto,2
 density bonus law,Density bonus,auto,2
@@ -155,7 +157,6 @@ Design Standards,Design Standards,auto,2
 development cap,Development cap,auto,2
 Discretionary Review,Discretionary Review,auto,2
 downzoning,Downzoning,auto,2
-fair housing,Fair housing,auto,2
 good neighbor policy,Good neighbor policy,auto,2
 governmental constraints,Governmental constraint,auto,2
 grandfathering,Grandfathering,auto,2
@@ -366,6 +367,7 @@ commercial corridor,Commercial corridor,auto,1
 Commercial parking requirements,Commercial parking requirements,auto,1
 Community Care Facilities,Community Care Facilities,auto,1
 Community Meetings,Community Meetings,auto,1
+comparability,Comparability,auto,1
 Comparable bedroom and bathroom count,Comparable bedroom and bathroom count,auto,1
 comparable replacement units,Comparable replacement units,auto,1
 Completeness,Completeness,auto,1
@@ -416,7 +418,6 @@ demolished,Demolished,auto,1
 demolition,Demolition,auto,1
 demolition moratorium,Demolition moratorium,auto,1
 Demolition Permit,Demolition Permit,auto,1
-denial of concession,Denial of concession,auto,1
 denial of SDBL concession,denial of SDBL concession,auto,1
 denial of waivers,Denial of waivers,auto,1
 dependent,Dependent,auto,1
@@ -427,6 +428,7 @@ development standard waivers,Development standard waivers,auto,1
 Diamond Bar Rezone LOI,Diamond Bar Rezone LOI,auto,1
 discretion,Discretion,auto,1
 Discrimination in Land Use Law,Discrimination in Land Use Law,auto,1
+dispersal,Dispersal,auto,1
 Disposition Approval,Disposition Approval,auto,1
 Distance between buildings,Distance between buildings,auto,1
 documentation of income,Documentation of income,auto,1
@@ -667,6 +669,7 @@ MI,MI,auto,1
 MI units,MI units,auto,1
 Mill Valley Corrective Action Letter,Mill Valley Corrective Action Letter,auto,1
 Mill Valley Successful Completion of Corrective Action Letter,Mill Valley Successful Completion of Corrective Action Letter,auto,1
+Milpitas,Milpitas,auto,1
 Milpitas Rezone LOI,Milpitas Rezone LOI,auto,1
 Minimum lot area per unit,Minimum lot area per unit,auto,1
 ministerial,Ministerial,auto,1
