@@ -1,6 +1,6 @@
 # HCD Technical Assistance and Enforcement Letters
 
-1,404 letters from HCD's Housing Accountability Unit, from the [Technical Assistance and Enforcement Letters Dashboard](https://www.hcd.ca.gov/hau/enforcement-letters). 1,384 have their full text in [`letters/`](letters/). Updated automatically; see [CHANGES.md](CHANGES.md) for what changed in the latest run.
+1,413 letters from HCD's Housing Accountability Unit, from the [Technical Assistance and Enforcement Letters Dashboard](https://www.hcd.ca.gov/hau/enforcement-letters). 1,385 have their full text in [`letters/`](letters/). Updated automatically; see [CHANGES.md](CHANGES.md) for what changed in the latest run.
 
 Search the text with GitHub's search box ("In this repository"), e.g. `65915 path:hau/letters`.
 
@@ -8,7 +8,7 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 
 | Year | Letters |
 |---|---|
-| [2026](index/2026.md) | 297 |
+| [2026](index/2026.md) | 306 |
 | [2025](index/2025.md) | 460 |
 | [2024](index/2024.md) | 278 |
 | [2023](index/2023.md) | 185 |
@@ -22,15 +22,15 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 
 | Letter type | Letters |
 |---|---|
-| Letter of Inquiry | 364 |
+| Letter of Inquiry | 371 |
 | Technical Assistance Letter | 340 |
 | Ordinance Findings Letter | 234 |
 | Technical Assistance Letter - Repeal Request | 211 |
 | Notice of Violation | 79 |
 | Housing Element Findings of Noncompliance/ Corrective Action | 46 |
-| Notice of Potential Violation | 27 |
+| Notice of Potential Violation | 28 |
 | Successful Completion of Corrective Action | 25 |
-| SB 79 Ordinance/Alternative Plan Findings Letter | 19 |
+| SB 79 Ordinance/Alternative Plan Findings Letter | 20 |
 | Letter of Support | 19 |
 | Decertification of Housing Element Compliance | 12 |
 | Recertification of Housing Element Compliance | 12 |
@@ -42,25 +42,26 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 
 | Housing law | Letters |
 |---|---|
-| Housing Element Law | 619 |
+| Housing Element Law | 627 |
 | Accessory Dwelling Unit Law | 489 |
 | Density Bonus Law | 103 |
 | Housing Accountability Act | 100 |
 | Housing Crisis Act of 2019 | 53 |
 | Duplexes and Urban Lot Splits (SB 9 of 2021) | 40 |
 | Affirmatively Further Fair Housing | 29 |
-| Transit Oriented Development Zones (SB 79 of 2025) | 23 |
+| Transit Oriented Development Zones (SB 79 of 2025) | 25 |
 | Portions of the Permit Streamlining Act | 23 |
 | Anti-Discrimination in Land Use Law | 13 |
 | Streamlined Ministerial Approval Process (SB 35 of 2017) | 12 |
 | Affordable Housing and High Road Jobs Act (AB 2011 of 2022) | 11 |
 | By-Right Supportive Housing Provisions | 11 |
 | Starter Home Revitalization Act (SB 684 of 2023) | 10 |
-| Other | 10 |
+| Other | 6 |
 | Minimum Parking Requirements (AB 2097 of 2022) | 5 |
 | No Net Loss | 4 |
 | Middle Class Housing Act (SB 6 of 2022) | 3 |
 | By-Right Low Barrier Navigation Centers | 3 |
+| Surplus Land Act | 3 |
 | Five Hearing Rule | 2 |
 | Affordable Housing on Faith and Higher Education Lands Act (SB 4 of 2023) | 1 |
 
@@ -69,7 +70,7 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 | Statute | Letters |
 |---|---|
 | 66316 | 460 |
-| 65585 | 328 |
+| 65585 | 334 |
 | 66314 | 314 |
 | 66315 | 314 |
 | 66317 | 314 |
@@ -79,7 +80,7 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 | 66318 | 280 |
 | 66319 | 221 |
 | 66320 | 218 |
-| 66321 | 217 |
+| 66321 | 216 |
 | 66330 | 214 |
 | 65589.5 | 159 |
 | 65588 | 135 |
