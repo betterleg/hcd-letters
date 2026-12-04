@@ -1,6 +1,6 @@
 # Standard language in HCD's HAU letters
 
-From 1,330 letters with text and 19,887 paragraphs of 20+ words, by `scripts/letter_patterns.py`. Names, dates and numbers are replaced with <JUR>, <DATE> and <N> so letters to different places compare as equal. A *group* is paragraphs that share at least half their 5-word phrases; a *variant* is a tighter group (85%) inside it. Groups in fewer than 25 letters are left out. Data: [`patterns.csv`](patterns.csv).
+From 1,332 letters with text and 19,927 paragraphs of 20+ words, by `scripts/letter_patterns.py`. Names, dates and numbers are replaced with <JUR>, <DATE> and <N> so letters to different places compare as equal. A *group* is paragraphs that share at least half their 5-word phrases; a *variant* is a tighter group (85%) inside it. Groups in fewer than 25 letters are left out. Data: [`patterns.csv`](patterns.csv).
 
 ## Recurring headings
 
@@ -59,11 +59,11 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > HCD requests a response by <DATE> with either (<N>) a description of how the ADU ordinance continues to comply with State ADU Law despite the changes to the law, or (<N>) a plan and timeline to either repeal the current ordinance or adopt an amended, compliant ordinance and submit it to HCD for review.
 
-### Group 5: 193 letters (15%), 2025–2026
+### Group 5: 193 letters (14%), 2025–2026
 
 > The most recent ADU ordinance on file for the <JTYPE> of <JUR> with the California Department of Housing and Community Development (HCD) is from 2023. Given the numerous changes to State ADU Law since the adoption of the ordinance, the ordinance may be outdated and out of compliance with State ADU Law. If HCD’s records are incorrect, and a new ordinance has been adopted, please submit it to the ADU Portal for HCD’s review.
 
-### Group 6: 193 letters (15%), 2025–2026
+### Group 6: 193 letters (14%), 2025–2026
 
 > Below are the changes to State ADU Law that have occurred in recent years and may warrant an update to the <JTYPE> of <JUR> ADU ordinance:
 
@@ -77,7 +77,7 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > Below are the changes to … an update to the <JTYPE> ~~of <JUR>~~ ADU ordinance:
 
-### Group 7: 193 letters (15%), 2025–2026
+### Group 7: 193 letters (14%), 2025–2026
 
 > met, including that the primary dwelling was substantially damaged or destroyed by an event referenced in the state of emergency proclamation (Gov. Code, § 66328). • Creates an exception to areas that fall under the California Coastal Act by requiring a local government or the Coastal Commission, as specified, to either approve or deny a coastal development permit application for an ADU within <N> days of receiving a completed application (Gov. Code, § 66329, subd. (a).) • Specifies that no reimbursement is required for school service charges, fees, or assessments sufficient to pay for the program or level of service within the meaning of Government Code section <N> (Gov. Code, § 66329). • Specifies that reasonable restrictions in covenants, restrictions, and conditions, as described in the Civil Code, shall not include any fees or other financial requirements (Civil Code, § <N>, subd. (b)). Changes to ADU Law in <N>: • SB <N> (Chapter <N> Statutes of <N>) made changes to the numbering of the sections of the Government Code for State ADU and JADU Laws. • Prohibits a local agency from denying a permit for an unpermitted ADU or JADU that was constructed before <DATE>, for building code violations, unless the local agency makes a finding that correcting the violation is necessary to comply with conditions that would otherwise deem a building substandard (Gov. Code, § 66332, subds. (a)-(c)). • Defines “livable space” as a space in a dwelling intended for human habitation, as the term appears in Government Code sections 66313, subdivision (e), and 66323, subdivision (a)(<N>)(A). • Provides that uncovered, off-street parking spaces demolished in conjunction with the construction of an ADU do not need to be replaced (Gov. Code, § 66314, subd. (d)(<N>)). • Changes the allowable number of detached ADUs on a lot with an existing multifamily dwelling to eight detached ADUs, provided that the number of ADUs does not exceed the number of existing units on the lot (Gov. Code, § 66323, subd. (a)(<N>)(A)(ii)). • Prohibits a local agency from imposing any objective development standards on 66323 Units that are not authorized by the provisions of Government Code section 66323, subdivision (a) (Gov. Code, § 66323, subd. (b)). Changes to ADU Law in <N>: • Sunsets a former prohibition on a local agency imposing an owner occupancy requirement on any ADU and instead prohibits a local agency from requiring owner occupancy for an ADU (Gov. Code, § 66315).
 
@@ -92,7 +92,7 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > Changes to ADU Law in … Code, § 66314, subd. (d)(<N>)). **• Changes the allowable number of detached ADUs on a lot with an existing multifamily dwelling to eight detached ADUs, provided that the number of ADUs does not exceed the number of existing units on the lot (Gov. Code, § 66323, subd. (a)(<N>)(A)(ii)). • Prohibits a local agency from imposing any objective development standards on 66323 Units that are not authorized by the provisions of Government Code section 66323, subdivision (a) (Gov. Code, § 66323, subd. (b)).**
 
-### Group 8: 193 letters (15%), 2025–2026
+### Group 8: 193 letters (14%), 2025–2026
 
 > If an existing ADU ordinance fails to meet the requirements of State ADU Law, the ordinance is “null and void” and the local jurisdiction must apply the standards set forth in State ADU Law until it adopts an ordinance that complies with state law (Gov. Code, § 66316). HCD recommends that a local jurisdiction with a noncompliant ADU ordinance repeal the ordinance to provide clarity for ADU applicants who may otherwise rely on the outdated ordinance.
 
