@@ -1,0 +1,21 @@
+{
+  "task": "CSTASK0027965",
+  "case_number": "HAU0003819",
+  "letter_date": "2026-11-19",
+  "jurisdiction": "Scotts Valley",
+  "letter_type": "Technical Assistance Letter",
+  "housing_laws": "Affordable Housing and High Road Jobs Act (AB 2011 of 2022)",
+  "statutes": "65912.100-65912.140",
+  "n_statutes": "1",
+  "keywords": "AB 2011",
+  "n_keywords": "1",
+  "copy": "PDF",
+  "letter_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/6da9bb494705531088b9fbbfe16d4328",
+  "hcd_letter": "Scotts Valley Technical Assistance Letter 11/19/2026",
+  "housing_law": "Affordable Housing and High Road Jobs Act (AB 2011 of 2022)",
+  "source_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/6da9bb494705531088b9fbbfe16d4328",
+  "fetched_from": "dashboard_link",
+  "pdf_bytes": 182568,
+  "text_chars": 4037,
+  "text_empty": false
+}
