@@ -3,7 +3,7 @@ ADU Ordinance,ADU ordinance,auto,119
 housing element,Housing element,auto,119
 housing element law,Housing element,auto,75
 Repeal Request,Repeal Request,auto,40
-LOI,Letter of inquiry,auto,35
+LOI,Letter of inquiry,auto,36
 noncompliance,Noncompliance,auto,26
 ADU,ADU,auto,24
 Builder's Remedy,Builder's remedy,auto,19
@@ -18,12 +18,12 @@ owner occupancy,Owner occupancy,auto,9
 parking,Parking,auto,9
 Permit Streamlining Act,Permit Streamlining Act,auto,9
 Preliminary application,Preliminary application,auto,9
+Programs,Programs,auto,9
 Unit Allowance,Unit Allowance,auto,9
 affirmatively furthering fair housing,Affirmatively furthering fair housing,auto,8
 housing element implementation,Housing element implementation,auto,8
 "LOI, Housing Element Law",Letter of inquiry | Housing element,auto,8
 moratorium,Moratorium,auto,8
-Programs,Programs,auto,8
 AB 2011,AB 2011,auto,7
 findings of denial,Findings of denial,auto,7
 Ordinance,Ordinance,auto,7
@@ -566,6 +566,7 @@ housing crisis act no net loss,Housing crisis act no net loss,auto,1
 Housing Element Backdate,Housing Element Backdate,auto,1
 Housing Element By-Right Site,Housing Element By-Right Site,auto,1
 housing element implementation program,Housing element implementation program,auto,1
+Housing Element Implementation: HEI,Housing Element Implementation: HEI,auto,1
 housing element past due,Housing element past due,auto,1
 Housing element policies,Housing element policies,auto,1
 Housing Element Rezones,Housing element rezone,auto,1

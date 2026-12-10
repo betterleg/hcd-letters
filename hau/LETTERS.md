@@ -1,6 +1,6 @@
 # HCD Technical Assistance and Enforcement Letters
 
-1,413 letters from HCD's Housing Accountability Unit, from the [Technical Assistance and Enforcement Letters Dashboard](https://www.hcd.ca.gov/hau/enforcement-letters). 1,388 have their full text in [`letters/`](letters/). Updated automatically; see [CHANGES.md](CHANGES.md) for what changed in the latest run.
+1,414 letters from HCD's Housing Accountability Unit, from the [Technical Assistance and Enforcement Letters Dashboard](https://www.hcd.ca.gov/hau/enforcement-letters). 1,391 have their full text in [`letters/`](letters/). Updated automatically; see [CHANGES.md](CHANGES.md) for what changed in the latest run.
 
 Search the text with GitHub's search box ("In this repository"), e.g. `65915 path:hau/letters`.
 
@@ -8,7 +8,7 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 
 | Year | Letters |
 |---|---|
-| [2026](index/2026.md) | 306 |
+| [2026](index/2026.md) | 307 |
 | [2025](index/2025.md) | 460 |
 | [2024](index/2024.md) | 278 |
 | [2023](index/2023.md) | 185 |
@@ -22,9 +22,9 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 
 | Letter type | Letters |
 |---|---|
-| Letter of Inquiry | 371 |
+| Letter of Inquiry | 372 |
 | Technical Assistance Letter | 340 |
-| Ordinance Findings Letter | 234 |
+| Ordinance Findings Letter | 235 |
 | Technical Assistance Letter - Repeal Request | 211 |
 | Notice of Violation | 79 |
 | Housing Element Findings of Noncompliance/ Corrective Action | 46 |
@@ -36,13 +36,12 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 | Recertification of Housing Element Compliance | 12 |
 | Technical Assistance Letter - Substantially Compliant Ordinance | 10 |
 | Determination Letter | 5 |
-| --Select Please-- | 1 |
 
 ## By housing law
 
 | Housing law | Letters |
 |---|---|
-| Housing Element Law | 627 |
+| Housing Element Law | 628 |
 | Accessory Dwelling Unit Law | 489 |
 | Density Bonus Law | 103 |
 | Housing Accountability Act | 100 |
@@ -70,7 +69,7 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 | Statute | Letters |
 |---|---|
 | 66316 | 460 |
-| 65585 | 334 |
+| 65585 | 335 |
 | 66314 | 314 |
 | 66315 | 314 |
 | 66317 | 314 |

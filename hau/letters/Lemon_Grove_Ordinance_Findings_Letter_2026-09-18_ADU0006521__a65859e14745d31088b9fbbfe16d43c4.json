@@ -1,0 +1,21 @@
+{
+  "task": "CSTASK0027263",
+  "case_number": "ADU0006521",
+  "letter_date": "2026-09-18",
+  "jurisdiction": "Lemon Grove",
+  "letter_type": "Ordinance Findings Letter",
+  "housing_laws": "Accessory Dwelling Unit Law",
+  "statutes": "66317, 66322",
+  "n_statutes": "1",
+  "keywords": "",
+  "n_keywords": "0",
+  "copy": "PDF",
+  "letter_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/a65859e14745d31088b9fbbfe16d43c4",
+  "hcd_letter": "Lemon Grove Ordinance Findings Letter 09/18/2026",
+  "housing_law": "Accessory Dwelling Unit Law",
+  "source_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/a65859e14745d31088b9fbbfe16d43c4",
+  "fetched_from": "dashboard_link",
+  "pdf_bytes": 207504,
+  "text_chars": 5724,
+  "text_empty": false
+}

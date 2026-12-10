@@ -1,0 +1,189 @@
+STATE OF CALIFORNIA – CALIFORNIA HOUSING AND HOMELESSNESS AGENCY                      GAVIN NEWSOM, Governor
+DEPARTMENT OF HOUSING AND COMMUNITY DEVELOPMENT
+DIVISION OF HOUSING POLICY DEVELOPMENT
+651 Bannon Street, 10th Floor, Suite 400
+Sacramento, CA 95811
+(916) 263-2911
+www.hcd.ca.gov
+
+
+
+
+          September 25, 2026
+
+
+
+          John Bacon
+          Electrical Distribution Mechanical Supervisor
+          Los Angeles Department of Water and Power
+          111 N. Hope Street
+          Los Angeles, CA 90012
+
+          Minye Pak
+          Chief, Development Services
+          City of Los Angeles
+          201 N. Figueroa Street, Suite 1030
+          Los Angeles, CA 90012
+
+          Dear John Bacon and Minye Pak:
+
+          RE: City of Los Angeles Department of Water and Power (LADWP) – State
+              Accessory Dwelling Unit (ADU) Law (Gov. Code, §§ 66310 - 66342) – Letter of
+              Technical Assistance
+
+          The California Department of Housing and Community Development (HCD) has
+          received several complaints regarding LADWP’s practices related to the application of
+          State ADU Law within its district. This letter provides technical assistance to LADWP to
+          clarify the areas of State ADU Law that are being misapplied.
+
+          Background
+
+          Since 2024, HCD has received over twenty complaints regarding LADWP and its
+          processing of ADU applications. While ADU permits are issued first by the City of Los
+          Angeles, LADWP is also considered a permitting agency 1 and therefore must also
+          adhere to State ADU Law when processing ADU applications. This letter addresses the
+          subject matter of seventeen of those complaints. To date, HCD has received six
+          complaints regarding ADU processing timelines and eleven complaints regarding both
+          LADWP’s encroachment permit process and processing timelines.
+
+          HCD recently reached out to LADWP to discuss some of the issues applicants were
+          experiencing and was told that LADWP would only speak with applicants in these
+
+1
+    Gov. Code § 66313, subd. (k).
+John Bacon, Electrical Distribution Mechanical Supervisor
+Minye Pak, Chief
+Page 2
+
+cases. HCD was told that the responses to our messages were provided “as a courtesy”
+and not to make another inquiry without the applicant being directly involved.
+
+Application Timelines
+
+HCD has received at least seventeen complaints about LADWP not approving or
+denying applications in a timely fashion. Multiple applicants have reported to HCD that
+they have been told by LADWP staff that applications are processed in the order
+received and that it can take anywhere from four to six months to process the
+application.
+
+Government Code section 66317 requires that permitting agencies “…shall either
+approve or deny the application to create or serve an accessory dwelling unit within 60
+days from the date the permitting agency receives a completed application… If the local
+agency has not approved or denied the completed application within 60 days, the
+application shall be deemed approved.” Section 66317 also provides timelines for
+determination of completeness and a framework for denial. As a permitting agency,
+LADWP must ministerially approve or deny ADU applications within 60 days.
+
+Encroachment Permit
+
+LADWP requires an encroachment permit for all garage conversion ADUs that are
+within 5 feet of a power pole. According to the information provided in the complaints
+received by HCD, LADWP does this by applying a “change of classification” to these
+units and then requiring the applicant to follow the encroachment permit process. When
+HCD requested more information from LADWP about this requirement, two
+representatives from LADWP both stated that they would not speak to HCD any further
+and would only discuss the issue with the applicant present.
+
+One complaint HCD received regards a permitted garage that was previously converted
+to an ADU without permits. The applicant now seeks to legalize the unpermitted ADU.
+The “change of classification”, which LADWP refused to define or provide clarity to HCD
+about, appears to trigger the application of standards that may render some units
+infeasible. In this case, it would require the applicant to partially demolish the garage to
+move it back five feet from the power pole. Since LADWP refused to provide information
+about this process to HCD, it is unclear how LADWP determined that the garage must
+be partially demolished or how it processed the encroachment permit application.
+However, the “change of classification” may not preclude the legalization of a previously
+unpermitted ADU, which is governed by Government Code section 66311.7.
+
+Legalization of Unpermitted ADUs
+
+Government Code section 66311.7 provides a penalty-free pathway to compliance for
+unpermitted ADUs created before January 1, 2020, legalizing units that are already in
+      John Bacon, Electrical Distribution Mechanical Supervisor
+      Minye Pak, Chief
+      Page 3
+
+      operation as housing. That section of the law states “Notwithstanding any other law, and
+      except as otherwise provided in subdivision (b), a local agency shall not deny a permit
+      for an unpermitted accessory dwelling unit or an unpermitted junior accessory dwelling
+      unit that was constructed before January 1, 2020, due to either…” violations of the
+      building code or violations of current State ADU Law. Only in the case of a “finding that
+      correcting [a] violation is necessary to comply with the standards specified in Section
+      17920.3 of the Health and Safety Code” 2 may an application consistent with Section
+      66311.7 be denied. LADWP may not preclude the legalization of an unpermitted unit for
+      any reason other than inconsistency with the relevant section of the Health and Safety
+      Code.
+
+      Non-Ministerial Application Processing
+
+      LADWP’s encroachment permit process is opaque. Upon request, LADWP was unable
+      to point to any written requirement for an encroachment permit or “change of
+      classification”. In LADWP’s rejection notice to the applicant, it included a permit
+      rejection table listing “Grant G-31512 (9/13/1923), unrecorded, with easement width
+      N/A”. The applicant requested a copy of “Grant G-31512” but did not receive an answer
+      from LADWP. Additionally, when asked about this by HCD, LADWP refused to discuss
+      the issue with HCD. No requirement for such an encroachment permit appears in the
+      City’s ADU governance. 3 However, Government code section 66316 states, “An existing
+      accessory dwelling unit ordinance governing the creation of an accessory dwelling unit
+      by a local agency or an accessory dwelling ordinance adopted by a local agency shall
+      provide an approval process that includes only ministerial provisions for the approval of
+      accessory dwelling units and shall not include any discretionary processes, provisions,
+      or requirements for those units, except as otherwise provided in this article.” An ADU
+      should not trigger a requirement for an additional discretionary permit.
+
+      LADWP’s encroachment permit requirement does not appear to be a written standard.
+      Since LADWP refused to provide more information about it to HCD, it is unclear whether
+      it is discretionary. However, ADU applications must be processed ministerially, and only
+      objective standards may be applied. Objective standards mean “standards that involve
+      no personal or subjective judgment by a public official and [that] are uniformly verifiable
+      by reference to an external and uniform benchmark or criterion available and knowable
+      by both the development applicant or proponent and the public official prior to
+      submittal.” 4
+
+
+
+2
+  Gov. Code, § 66311.7, subd. (b).
+3
+  The City of Los Angeles has not, at the time of this writing, adopted an Ordinance that is consistent
+with State ADU Law.
+4
+  Gov. Code, § 66313, subd. (i).
+        John Bacon, Electrical Distribution Mechanical Supervisor
+        Minye Pak, Chief
+        Page 4
+
+        Additionally, the encroachment requirement appears to be a local policy that would
+        conflict with Government Code section 66317, subdivision (c), which states “No local
+        ordinance, policy, or regulation, other than an accessory dwelling unit ordinance
+        consistent with this article shall be the basis for the delay or denial of a building permit
+        or a use permit under this section.”
+
+        Conclusion
+
+        HCD remains committed to supporting local agencies in facilitating housing at all
+        income levels and hopes that LADWP finds these clarifications helpful. In addition, HCD
+        has enforcement authority over State ADU Law, among other state housing laws. 5
+        Accordingly, HCD may review local government actions to determine consistency with
+        these laws. If HCD finds that a jurisdiction is in violation of state law, HCD may notify
+        the California Office of the Attorney General. HCD requests a written response from
+        LADWP by October 23, 2026, indicating how LADWP plans to implement the guidance
+        provided in this letter. HCD welcomes the opportunity to assist LADWP fully complying
+        with State ADU Law. Please feel free to contact Mike Van Gorder at
+        mike.vangorder@hcd.ca.gov
+        if you have any questions.
+
+        Sincerely,
+
+
+
+
+        Jamie Candelaria
+        Section Chief, ADU Policy
+        Housing Policy Development Division
+
+
+
+
+5
+    Gov. Code, § 65585, subd. (j)
