@@ -1,6 +1,6 @@
 # HCD Technical Assistance and Enforcement Letters
 
-1,414 letters from HCD's Housing Accountability Unit, from the [Technical Assistance and Enforcement Letters Dashboard](https://www.hcd.ca.gov/hau/enforcement-letters). 1,391 have their full text in [`letters/`](letters/). Updated automatically; see [CHANGES.md](CHANGES.md) for what changed in the latest run.
+1,417 letters from HCD's Housing Accountability Unit, from the [Technical Assistance and Enforcement Letters Dashboard](https://www.hcd.ca.gov/hau/enforcement-letters). 1,391 have their full text in [`letters/`](letters/). Updated automatically; see [CHANGES.md](CHANGES.md) for what changed in the latest run.
 
 Search the text with GitHub's search box ("In this repository"), e.g. `65915 path:hau/letters`.
 
@@ -8,7 +8,7 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 
 | Year | Letters |
 |---|---|
-| [2026](index/2026.md) | 307 |
+| [2026](index/2026.md) | 310 |
 | [2025](index/2025.md) | 460 |
 | [2024](index/2024.md) | 278 |
 | [2023](index/2023.md) | 185 |
@@ -23,8 +23,8 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 | Letter type | Letters |
 |---|---|
 | Letter of Inquiry | 372 |
-| Technical Assistance Letter | 340 |
-| Ordinance Findings Letter | 235 |
+| Technical Assistance Letter | 341 |
+| Ordinance Findings Letter | 237 |
 | Technical Assistance Letter - Repeal Request | 211 |
 | Notice of Violation | 79 |
 | Housing Element Findings of Noncompliance/ Corrective Action | 46 |
@@ -42,8 +42,8 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 | Housing law | Letters |
 |---|---|
 | Housing Element Law | 628 |
-| Accessory Dwelling Unit Law | 489 |
-| Density Bonus Law | 103 |
+| Accessory Dwelling Unit Law | 492 |
+| Density Bonus Law | 104 |
 | Housing Accountability Act | 100 |
 | Housing Crisis Act of 2019 | 53 |
 | Duplexes and Urban Lot Splits (SB 9 of 2021) | 40 |
@@ -68,27 +68,27 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 
 | Statute | Letters |
 |---|---|
-| 66316 | 460 |
+| 66316 | 462 |
 | 65585 | 335 |
-| 66314 | 314 |
-| 66315 | 314 |
-| 66317 | 314 |
-| 66312 | 311 |
-| 66313 | 311 |
-| 66310 | 309 |
+| 66314 | 316 |
+| 66315 | 316 |
+| 66317 | 316 |
+| 66312 | 313 |
+| 66313 | 313 |
+| 66310 | 311 |
 | 66318 | 280 |
-| 66319 | 221 |
+| 66319 | 222 |
 | 66320 | 218 |
 | 66321 | 216 |
 | 66330 | 214 |
 | 65589.5 | 159 |
 | 65588 | 135 |
-| 66311.5 | 96 |
-| 66311.7 | 93 |
-| 66313.5 | 93 |
+| 66311.5 | 98 |
+| 66311.7 | 95 |
+| 66313.5 | 95 |
 | 66327 | 55 |
 | 65580-65589.11 | 43 |
-| 66326 | 31 |
+| 66326 | 33 |
 | 65583.2 | 30 |
 | 8899.50 | 26 |
 | 65585(j) | 26 |

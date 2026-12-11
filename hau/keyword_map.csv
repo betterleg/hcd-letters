@@ -7,25 +7,27 @@ LOI,Letter of inquiry,auto,36
 noncompliance,Noncompliance,auto,26
 ADU,ADU,auto,24
 Builder's Remedy,Builder's remedy,auto,19
-base density,Base density,auto,15
+base density,Base density,auto,16
 NOV,Notice of violation,auto,13
 objective standards,Objective standards,auto,13
 replacement,Replacement,auto,13
 letter of inquiry,Letter of inquiry,auto,11
+owner occupancy,Owner occupancy,auto,11
+Unit Allowance,Unit Allowance,auto,11
 No net loss,No net loss,auto,10
 density bonus,Density bonus,auto,9
-owner occupancy,Owner occupancy,auto,9
 parking,Parking,auto,9
 Permit Streamlining Act,Permit Streamlining Act,auto,9
 Preliminary application,Preliminary application,auto,9
 Programs,Programs,auto,9
-Unit Allowance,Unit Allowance,auto,9
 affirmatively furthering fair housing,Affirmatively furthering fair housing,auto,8
 housing element implementation,Housing element implementation,auto,8
 "LOI, Housing Element Law",Letter of inquiry | Housing element,auto,8
 moratorium,Moratorium,auto,8
 AB 2011,AB 2011,auto,7
 findings of denial,Findings of denial,auto,7
+height,Height,auto,7
+major transit stop,Major transit stop,auto,7
 Ordinance,Ordinance,auto,7
 ordinance review,Ordinance review,auto,7
 rezone,Rezone,auto,7
@@ -33,12 +35,11 @@ SB 79,SB 79,auto,7
 SB 9,SB 9,auto,7
 Concession,Concession,auto,6
 group homes,Group homes,auto,6
-height,Height,auto,6
 housing accountability act,Housing Accountability Act,auto,6
-major transit stop,Major transit stop,auto,6
 notice of violation,Notice of violation,auto,6
 SB 35,SB 35,auto,6
 SDBL,Density bonus,auto,6
+Size,Size,auto,6
 urban lot split,Urban lot split,auto,6
 VHFHSZ,VHFHSZ,auto,6
 AFFH,Affirmatively furthering fair housing,auto,5
@@ -62,10 +63,11 @@ height limit,Height,auto,4
 Housing Crisis Act,Housing Crisis Act,auto,4
 housing development project,Housing development project,auto,4
 housing element rezone,Housing element rezone,auto,4
+Impact Fees,Impact Fees,auto,4
 inclusionary zoning,Inclusionary zoning,auto,4
 Letter of Support,Letter of Support,auto,4
+maximum allowable residential density,Maximum allowable residential density,auto,4
 setbacks,Setback,auto,4
-Size,Size,auto,4
 substantial compliance,Substantial compliance,auto,4
 Substantially Compliant,Substantially Compliant,auto,4
 Surplus Land Act,Surplus Land Act,auto,4
@@ -97,7 +99,6 @@ incentives,Incentives,auto,3
 Industrial Employment Hub,Industrial Employment Hub,auto,3
 LAFCO,LAFCO,auto,3
 LCP,LCP,auto,3
-maximum allowable residential density,Maximum allowable residential density,auto,3
 moderate income units,Moderate income units,auto,3
 No Net Loss of Jurisdiction Capacity,No net loss,auto,3
 non-submittal,Non-submittal,auto,3
@@ -172,7 +173,6 @@ housing element constraints analysis,Housing element constraints analysis,auto,2
 housing element program,Housing element program,auto,2
 housing element program commitments,Housing element program commitments,auto,2
 housing element revision,Housing element revision,auto,2
-Impact Fees,Impact Fees,auto,2
 inconsistency,Inconsistency,auto,2
 initial density bonus,Initial density bonus,auto,2
 integral facilities,Integral facilities,auto,2
@@ -260,6 +260,7 @@ ADU Bonus Program,ADU Bonus Program,auto,1
 ADU conversion with SB 9,ADU conversion with SB 9,auto,1
 ADU Ordinance Review,ADU ordinance,auto,1
 ADU ordinance.,ADU ordinance,auto,1
+ADUs,ADU,auto,1
 ADUs and Duplexes,ADUs and Duplexes,auto,1
 ADUs and SB9,ADUs and SB9,auto,1
 ADUs on split lots,ADUs on split lots,auto,1
@@ -342,6 +343,7 @@ CDP,CDP,auto,1
 census,Census,auto,1
 CEQA delay,CEQA delay,auto,1
 Cerritos Rezone LOI,Cerritos Rezone LOI,auto,1
+Certificate of Occupancy,Certificate of Occupancy,auto,1
 CHAS database,CHAS database,auto,1
 childcare,Childcare,auto,1
 Chino Hills Rezone LOI,Chino Hills Rezone LOI,auto,1
@@ -422,6 +424,7 @@ Demolition Permit,Demolition Permit,auto,1
 denial of SDBL concession,denial of SDBL concession,auto,1
 denial of waivers,Denial of waivers,auto,1
 dependent,Dependent,auto,1
+dependent project,Dependent project,auto,1
 Detached ADU Separation,Detached ADU Separation,auto,1
 determined to be complete,Determined to be complete,auto,1
 development standard,Development standard,auto,1
@@ -588,6 +591,7 @@ inclusionary housing,Inclusionary housing,auto,1
 income data,Income data,auto,1
 income of existing tenants,Income of existing tenants,auto,1
 independent,Independent,auto,1
+independent project,Independent project,auto,1
 Indio Rezone LOI,Indio Rezone LOI,auto,1
 individual conveyance,Individual conveyance,auto,1
 individual sale,Individual sale,auto,1
@@ -744,6 +748,7 @@ OWTS,OWTS,auto,1
 "oxnard, housing element implementation, loi",Oxnard | Housing element implementation | Letter of inquiry,auto,1
 pad,Pad,auto,1
 palmdale,Palmdale,auto,1
+Palo Alto,Palo Alto,auto,1
 Paramount Rezone Corrective Action Letter,Paramount Rezone Corrective Action Letter,auto,1
 Paramount Rezone LOI,Paramount Rezone LOI,auto,1
 Parking Exceptions,Parking Exceptions,auto,1
@@ -990,6 +995,7 @@ Termination of Exclusive Negotiation Agreement (ENA),Termination of Exclusive Ne
 Tiburon Rezone LOI,Tiburon Rezone LOI,auto,1
 TOD zone map,TOD zone map,auto,1
 tolled timelines,Tolled timelines,auto,1
+Total Units,Total Units,auto,1
 Total vs. Overall,Total vs. Overall,auto,1
 Tracy,Tracy,auto,1
 train station,Train station,auto,1
