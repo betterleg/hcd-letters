@@ -1,0 +1,21 @@
+{
+  "task": "CSTASK0027999",
+  "case_number": "HAU0004054",
+  "letter_date": "2026-11-25",
+  "jurisdiction": "Arcadia",
+  "letter_type": "Letter of Inquiry",
+  "housing_laws": "Housing Element Law",
+  "statutes": "65585",
+  "n_statutes": "1",
+  "keywords": "LOI | Programs | housing element implementation | letter of inquiry",
+  "n_keywords": "4",
+  "copy": "PDF",
+  "letter_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/cfaf899d47fc571088b9fbbfe16d43d9",
+  "hcd_letter": "Arcadia Letter of Inquiry 11/25/2026",
+  "housing_law": "Housing Element Law",
+  "source_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/cfaf899d47fc571088b9fbbfe16d43d9",
+  "fetched_from": "dashboard_link",
+  "pdf_bytes": 246293,
+  "text_chars": 5920,
+  "text_empty": false
+}

@@ -1,0 +1,21 @@
+{
+  "task": "CSTASK0028042",
+  "case_number": "HAU0004073",
+  "letter_date": "2026-12-01",
+  "jurisdiction": "Bellflower",
+  "letter_type": "Letter of Inquiry",
+  "housing_laws": "Housing Element Law",
+  "statutes": "65585",
+  "n_statutes": "1",
+  "keywords": "LOI | Programs | housing element implementation | letter of inquiry",
+  "n_keywords": "4",
+  "copy": "PDF",
+  "letter_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/26a6e01b3bbcd3106445e40864e45a48",
+  "hcd_letter": "Bellflower Letter of Inquiry 12/01/2026",
+  "housing_law": "Housing Element Law",
+  "source_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/26a6e01b3bbcd3106445e40864e45a48",
+  "fetched_from": "dashboard_link",
+  "pdf_bytes": 260554,
+  "text_chars": 9293,
+  "text_empty": false
+}

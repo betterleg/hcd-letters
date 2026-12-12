@@ -1,0 +1,21 @@
+{
+  "task": "CSTASK0028048",
+  "case_number": "HAU0004076",
+  "letter_date": "2026-12-01",
+  "jurisdiction": "Cerritos",
+  "letter_type": "Letter of Inquiry",
+  "housing_laws": "Housing Element Law",
+  "statutes": "65585",
+  "n_statutes": "1",
+  "keywords": "housing element implementation program",
+  "n_keywords": "1",
+  "copy": "PDF",
+  "letter_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/775551df47f8171088b9fbbfe16d43f4",
+  "hcd_letter": "Cerritos Letter of Inquiry 12/01/2026",
+  "housing_law": "Housing Element Law",
+  "source_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/775551df47f8171088b9fbbfe16d43f4",
+  "fetched_from": "dashboard_link",
+  "pdf_bytes": 226980,
+  "text_chars": 10294,
+  "text_empty": false
+}
