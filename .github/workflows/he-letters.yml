@@ -31,7 +31,7 @@ jobs:
           node-version: "22"
 
       - name: Install pdftotext and OCR
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr python3-numpy
+        run: bash scripts/apt_install.sh poppler-utils tesseract-ocr python3-numpy   # drops broken extra apt sources first
 
       - name: Keep last run's table for comparison
         run: cp he_letters/letters.csv "$RUNNER_TEMP/previous.csv" 2>/dev/null || touch "$RUNNER_TEMP/previous.csv"

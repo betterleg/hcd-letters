@@ -25,7 +25,7 @@ jobs:
       - uses: actions/checkout@v5
 
       - name: Install pdftotext, OCR and numpy
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr python3-numpy
+        run: bash scripts/apt_install.sh poppler-utils tesseract-ocr python3-numpy   # drops broken extra apt sources first
 
       - name: Re-parse everything
         run: bash scripts/reparse_all.sh

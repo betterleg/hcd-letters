@@ -15,6 +15,8 @@ Each job does the following:
 4. Rebuilds the indexes and commits everything.
 5. Opens an issue listing the new letters, which GitHub emails to you.
 
+Related: the [Housing Laws Navigator](https://betterleg.github.io/housing-laws-navigator/) shows the California housing statutes these letters cite.
+
 ## Website: HCD Letter Tracker
 
 `site/` is a public web page built from this repo's data and published on GitHub Pages at **https://<your-user>.github.io/hcd-letters/** (for this repo, https://betterleg.github.io/hcd-letters/). It has eight tabs:

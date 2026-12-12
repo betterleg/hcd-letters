@@ -40,7 +40,8 @@ jobs:
       - name: Check tab navigation (click every tab, leave, come back, Back/Forward)
         run: |
           pip install -q playwright
-          python3 -m playwright install --with-deps chromium
+          bash scripts/apt_install.sh   # drops broken extra apt sources (packages.microsoft.com 403) before Playwright's apt step
+          python3 -m playwright install --with-deps chromium || python3 -m playwright install chromium
           python3 tests/nav_test.py site
       - name: Privacy check (no secrets or personal terms in what gets published)
         run: python3 scripts/check_public.py
