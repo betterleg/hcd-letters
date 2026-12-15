@@ -1,0 +1,21 @@
+{
+  "task": "CSTASK0028170",
+  "case_number": "ADU0009515",
+  "letter_date": "2026-11-17",
+  "jurisdiction": "Maywood",
+  "letter_type": "Ordinance Findings Letter",
+  "housing_laws": "Accessory Dwelling Unit Law",
+  "statutes": "66310 | 66311.5 | 66311.7 | 66312 | 66313 | 66313.5 | 66314 | 66315 | 66316 | 66317 | 66326",
+  "n_statutes": "11",
+  "keywords": "Certificate of Occupancy | Impact Fees | Size | Unit Allowance | owner occupancy",
+  "n_keywords": "5",
+  "copy": "PDF",
+  "letter_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/ad1a939a3bcd93106445e40864e45a8c",
+  "hcd_letter": "Maywood Ordinance Findings Letter 11/17/2026",
+  "housing_law": "Accessory Dwelling Unit Law",
+  "source_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/ad1a939a3bcd93106445e40864e45a8c",
+  "fetched_from": "dashboard_link",
+  "pdf_bytes": 237891,
+  "text_chars": 20330,
+  "text_empty": false
+}

@@ -1,0 +1,21 @@
+{
+  "task": "CSTASK0027937",
+  "case_number": "ADU0009403",
+  "letter_date": "2026-11-17",
+  "jurisdiction": "Upland",
+  "letter_type": "Technical Assistance Letter - Substantially Compliant Ordinance",
+  "housing_laws": "Accessory Dwelling Unit Law",
+  "statutes": "66310 | 66311.5 | 66311.7 | 66312 | 66313 | 66313.5 | 66314 | 66315 | 66316 | 66317 | 66318 | 66327",
+  "n_statutes": "12",
+  "keywords": "Substantially Compliant",
+  "n_keywords": "1",
+  "copy": "PDF",
+  "letter_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/f76c6b1e3b41d3106445e40864e45ac4",
+  "hcd_letter": "Upland Technical Assistance Letter - Substantially Compliant Ordinance 11/17/2026",
+  "housing_law": "Accessory Dwelling Unit Law",
+  "source_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/f76c6b1e3b41d3106445e40864e45ac4",
+  "fetched_from": "dashboard_link",
+  "pdf_bytes": 186953,
+  "text_chars": 4086,
+  "text_empty": false
+}

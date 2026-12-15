@@ -1,0 +1,21 @@
+{
+  "task": "CSTASK0028179",
+  "case_number": "ADU0009197",
+  "letter_date": "2026-11-02",
+  "jurisdiction": "Ojai",
+  "letter_type": "Technical Assistance Letter",
+  "housing_laws": "Accessory Dwelling Unit Law",
+  "statutes": "66311.5",
+  "n_statutes": "1",
+  "keywords": "",
+  "n_keywords": "0",
+  "copy": "PDF",
+  "letter_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/b5052b1e3b01d3106445e40864e45aaf",
+  "hcd_letter": "Ojai Technical Assistance Letter 11/02/2026",
+  "housing_law": "Accessory Dwelling Unit Law",
+  "source_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/b5052b1e3b01d3106445e40864e45aaf",
+  "fetched_from": "dashboard_link",
+  "pdf_bytes": 193794,
+  "text_chars": 5415,
+  "text_empty": false
+}
