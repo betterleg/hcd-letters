@@ -1,0 +1,21 @@
+{
+  "task": "CSTASK0028151",
+  "case_number": "HAU0004094",
+  "letter_date": "2026-12-08",
+  "jurisdiction": "Torrance",
+  "letter_type": "Letter of Inquiry",
+  "housing_laws": "Housing Element Law",
+  "statutes": "65585",
+  "n_statutes": "1",
+  "keywords": "Housing Element Implementation: HEI | LOI | Programs",
+  "n_keywords": "3",
+  "copy": "PDF",
+  "letter_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/faaf05b73b8517106445e40864e45a74",
+  "hcd_letter": "Torrance Letter of Inquiry 12/08/2026",
+  "housing_law": "Housing Element Law",
+  "source_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/faaf05b73b8517106445e40864e45a74",
+  "fetched_from": "dashboard_link",
+  "pdf_bytes": 221747,
+  "text_chars": 17480,
+  "text_empty": false
+}

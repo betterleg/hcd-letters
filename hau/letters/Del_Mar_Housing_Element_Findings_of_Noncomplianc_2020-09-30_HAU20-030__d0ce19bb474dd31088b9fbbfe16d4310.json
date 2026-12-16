@@ -1,0 +1,21 @@
+{
+  "task": "CSTASK0010750",
+  "case_number": "HAU20-030",
+  "letter_date": "2020-09-30",
+  "jurisdiction": "Del Mar",
+  "letter_type": "Housing Element Findings of Noncompliance/ Corrective Action",
+  "housing_laws": "Housing Element Law",
+  "statutes": "65583",
+  "n_statutes": "1",
+  "keywords": "rezone",
+  "n_keywords": "1",
+  "copy": "PDF",
+  "letter_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/d0ce19bb474dd31088b9fbbfe16d4310",
+  "hcd_letter": "Del Mar Housing Element Findings of Noncompliance/ Corrective Action 09/30/2020",
+  "housing_law": "Housing Element Law",
+  "source_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/d0ce19bb474dd31088b9fbbfe16d4310",
+  "fetched_from": "dashboard_link",
+  "pdf_bytes": 136809,
+  "text_chars": 4890,
+  "text_empty": false
+}
