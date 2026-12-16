@@ -1,0 +1,21 @@
+{
+  "task": "CSTASK0027412",
+  "case_number": "ADU0009210",
+  "letter_date": "2026-10-05",
+  "jurisdiction": "Pico Rivera",
+  "letter_type": "Ordinance Findings Letter",
+  "housing_laws": "Accessory Dwelling Unit Law",
+  "statutes": "66310 | 66312 | 66313 | 66314 | 66315 | 66316 | 66317 | 66318 | 66319 | 66320 | 66321 | 66330",
+  "n_statutes": "12",
+  "keywords": "",
+  "n_keywords": "0",
+  "copy": "PDF",
+  "letter_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/230623de3b01d3106445e40864e45ad1",
+  "hcd_letter": "Pico Rivera Ordinance Findings Letter 10/05/2026",
+  "housing_law": "Accessory Dwelling Unit Law",
+  "source_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/230623de3b01d3106445e40864e45ad1",
+  "fetched_from": "dashboard_link",
+  "pdf_bytes": 230269,
+  "text_chars": 7384,
+  "text_empty": false
+}

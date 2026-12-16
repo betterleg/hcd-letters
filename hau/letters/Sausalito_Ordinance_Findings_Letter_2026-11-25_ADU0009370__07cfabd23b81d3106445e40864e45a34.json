@@ -1,0 +1,21 @@
+{
+  "task": "CSTASK0028045",
+  "case_number": "ADU0009370",
+  "letter_date": "2026-11-25",
+  "jurisdiction": "Sausalito",
+  "letter_type": "Ordinance Findings Letter",
+  "housing_laws": "Accessory Dwelling Unit Law",
+  "statutes": "21064.3 | 66323",
+  "n_statutes": "2",
+  "keywords": "ADU | Sausalito | eaves | height | roof pitch",
+  "n_keywords": "5",
+  "copy": "PDF",
+  "letter_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/07cfabd23b81d3106445e40864e45a34",
+  "hcd_letter": "Sausalito Ordinance Findings Letter 11/25/2026",
+  "housing_law": "Accessory Dwelling Unit Law",
+  "source_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/07cfabd23b81d3106445e40864e45a34",
+  "fetched_from": "dashboard_link",
+  "pdf_bytes": 326195,
+  "text_chars": 14298,
+  "text_empty": false
+}

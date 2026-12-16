@@ -1,6 +1,6 @@
 # Standard language in HCD's HAU letters
 
-From 1,347 letters with text and 20,137 paragraphs of 20+ words, by `scripts/letter_patterns.py`. Names, dates and numbers are replaced with <JUR>, <DATE> and <N> so letters to different places compare as equal. A *group* is paragraphs that share at least half their 5-word phrases; a *variant* is a tighter group (85%) inside it. Groups in fewer than 25 letters are left out. Data: [`patterns.csv`](patterns.csv).
+From 1,351 letters with text and 20,234 paragraphs of 20+ words, by `scripts/letter_patterns.py`. Names, dates and numbers are replaced with <JUR>, <DATE> and <N> so letters to different places compare as equal. A *group* is paragraphs that share at least half their 5-word phrases; a *variant* is a tighter group (85%) inside it. Groups in fewer than 25 letters are left out. Data: [`patterns.csv`](patterns.csv).
 
 ## Recurring headings
 
@@ -25,7 +25,7 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > ~~Housing~~ **HCD recognizes that, ultimately, state housing laws are effective only with the cooperation of local governments and understands staffing and resource constraints that may hinder efforts to gain compliance. However, housing** elements are essential to developing … that fail to comply with **State** Housing Element Law. **To meet the 6th cycle update requirements, the <JTYPE> must submit a draft housing element to HCD for review, consider HCD’s written findings, adopt the housing element, and submit it to HCD for review and determination of substantial compliance. (Gov. Code, § 65585.)**
 
-### Group 2: 210 letters (16%), 2021–2026
+### Group 2: 213 letters (16%), 2021–2026
 
 > HCD appreciates the <JTYPE> efforts in the preparation and adoption of the Ordinance and welcomes the opportunity to assist the <JTYPE> in fully complying with State ADU Law. Please feel free to contact Mike Van Gorder at Mike.VanGorder@hcd.ca.gov if you have any questions or wish to discuss any of HCD’s findings.
 
@@ -33,21 +33,21 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 |---|---|---|
 | 1 | 35 | 2021–2024 |
 | 2 | 28 | 2023–2026 |
-| 3 | 10 | 2026–2026 |
+| 3 | 12 | 2026–2026 |
 | 4 | 9 | 2025–2026 |
 
 How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > HCD appreciates the <JTYPE> efforts … with State ADU Law. Please **feel free to** contact Mike Van ~~Gorder, of our staff, at (<N>) <N>-<N> or~~ **Gorder** at mike.vangorder@hcd.ca.gov if you have any ~~questions or would like HCD’s technical assistance in these matters.~~ **questions.**
 
-### Group 3: 201 letters (15%), 2021–2026
+### Group 3: 204 letters (15%), 2021–2026
 
 > Thank you for submitting the <JTYPE> of <JUR> (<JTYPE>) ADU Ordinance No. <N> (Ordinance), adopted <DATE>, to the California Department of Housing and Community Development (HCD). HCD has reviewed the Ordinance and submits these written findings pursuant to Government Code section 66326, subdivision (a). HCD finds that the Ordinance fails to comply with State ADU Laws in the manner noted below. Pursuant to Government Code section 66326, subdivision (b)(<N>), the <JTYPE> has up to <N> days to respond to these findings. Accordingly, the <JTYPE> must provide a written response to these findings no later than <DATE>, with a plan to either amend the current ordinance or adopt a resolution with findings. <N> Responses should be submitted formally on agency letterhead.
 
 | Variant | Letters | Years |
 |---|---|---|
 | 1 | 69 | 2022–2026 |
-| 2 | 26 | 2025–2026 |
+| 2 | 29 | 2025–2026 |
 | 3 | 18 | 2022–2024 |
 | 4 | 13 | 2022–2024 |
 
@@ -139,14 +139,14 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > Various consequences may apply if … housing element in compliance with **State** Housing Element Law, including ineligibility … application of the “builder’s remedy.” ~~<N>~~ **(Gov. Code, §§ 65585, subds. (j), (l)(<N>), (i), 65589.5, subd. (d)(<N>).)**
 
-### Group 12: 173 letters (13%), 2021–2026
+### Group 12: 176 letters (13%), 2021–2026
 
 > The Ordinance addresses many statutory requirements; however, HCD finds that the Ordinance does not comply with State ADU Law as follows:
 
 | Variant | Letters | Years |
 |---|---|---|
 | 1 | 89 | 2022–2026 |
-| 2 | 73 | 2024–2026 |
+| 2 | 76 | 2024–2026 |
 | 3 | 7 | 2021–2024 |
 
 How variant 2 differs from variant 1 (~~removed~~, **added**):
@@ -216,11 +216,11 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > Updates to the ADU Handbook (<N>) • Clarifies that ADU Law prohibits deed restrictions on ADUs. A deed restriction would be an “additional standard” and thus cannot be imposed on ADUs (Gov. Code, § 66315). • Clarifies that homeowners’ associations (HOAs), as a third party, cannot influence the approval of an application to create an ADU. Third party reviews by an HOA or their representatives or agents would violate State ADU Law. (Gov. Code, § 66315.) No other local ordinances, policies, or regulations may be applied in the approval or denial of an ADU or junior ADU (JADU) permit application (Gov. Code, § 66317, subd. (c)). • Clarifies that a local agency may not require parking as a condition to permitting a JADU, even when the JADU is converted from an attached garage (Gov. Code, § 66334, subd. (a)).
 
-### Group 18: 155 letters (12%), 2025–2026
+### Group 18: 155 letters (11%), 2025–2026
 
 > Changes to ADU Law in <N>: • Sunsets a former prohibition on a local agency imposing an owner occupancy requirement on any ADU and instead prohibits a local agency from requiring owner occupancy for an ADU (Gov. Code, § 66315). • Allows a local agency to adopt a local ordinance to allow the separate conveyance of the primary dwelling unit and ADU(s) as condominiums, subject to certain conditions (Gov. Code, §§ 66340-66342).
 
-### Group 19: 155 letters (12%), 2021–2025
+### Group 19: 155 letters (11%), 2021–2025
 
 > <N> For purposes of the Housing Accountability Act, housing for very low-, low-, or moderate-income households is defined as having at least <N> percent of units set aside for low-income residents or <N> percent of units set aside for middle-income residents. (Gov. Code § 65589.5, subd. (h)(<N>).)
 
@@ -277,13 +277,13 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > ~~Changes to ADU Law in <N>: • Specifies that if a JADU has shared sanitation facilities with the primary structure, owner-occupancy will be required. If the JADU does not have shared sanitation facilities, owner-occupancy will not be required (Gov. Code, § 66333, subd. (b)). • Requires rental terms for JADUs for terms longer than <N> days (Gov. Code, § 66333, subd. (g)). • Specifies that if a local agency fails to submit an adopted ADU ordinance to HCD within the <N>-day timeline or fails to respond to HCD’s findings regarding their ordinance within the <N>-day timeline, that ordinance is null and void and the local agency must only apply State ADU Law when permitting ADUs (Gov. Code, § 66326, subd. (d)).~~ • Revises the definition of … made complete in the written ~~notice~~ **notice,** and authorizes the applicant to … subds. (b)(<N>)(A), (b)(<N>)(B), and (b)(<N>)). **• Specifies the number of allowable ADUs per lot with a proposed or existing single-family dwelling (Gov. Code, § 66323, subd. (a). • Clarifies that fire sprinklers are not required for a JADU if the primary residence does not have fire sprinklers and that the addition of a JADU cannot trigger the requirement for fire sprinklers (Gov. Code, § 66323, subd. (d)). • Adds section 66333.5, which specifies that if a local agency fails to submit an adopted JADU ordinance to HCD within the <N>-day timeline or fails to respond to HCD’s findings regarding their ordinance within the <N>-day timeline, that ordinance is null and void and the local agency must only apply State ADU Law when processing applications for ADUs. • Requires a local agency to issue a certificate of occupancy for an ADU constructed in a county that is subject to a proclamation of a state of emergency made by the Governor on or after <DATE>, even if the primary dwelling has not yet been issued a certificate of occupancy, if certain requirements are**
 
-### Group 23: 132 letters (10%), 2022–2026
+### Group 23: 135 letters (10%), 2022–2026
 
 > <N> Gov. Code, § 66326, subd. (c)(<N>). <N> Gov. Code, § 66326, subd. (b)(<N>)(A). <N> Gov. Code, § 66326, subd. (b)(<N>)(B). <N> Gov. Code, § 66326, subd. (c)(<N>).
 
 | Variant | Letters | Years |
 |---|---|---|
-| 1 | 56 | 2024–2026 |
+| 1 | 58 | 2024–2026 |
 | 2 | 31 | 2024–2026 |
 | 3 | 20 | 2022–2025 |
 | 4 | 8 | 2026–2026 |
@@ -292,23 +292,23 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > <N> Gov. Code, § 66326, … Code, § 66326, subd. (b)(<N>)(B). ~~<N> Gov. Code, § 66326, subd. (c)(<N>).~~
 
-### Group 24: 132 letters (10%), 2022–2025
-
-> HCD will consider any written response before taking further action authorized by Government Code section 65585, subdivision (j), including referral to the California Office of the Attorney General.
-
-### Group 25: 129 letters (10%), 2022–2026
+### Group 24: 132 letters (10%), 2022–2026
 
 > The <JTYPE> has two options in response to this letter. <N> The <JTYPE> can either <N>) amend the Ordinance to comply with State ADU Law <N> or <N>) adopt the Ordinance without changes and include findings in its resolution accompanying the Ordinance that explain the reasons the <JTYPE> believes that the Ordinance complies with State ADU Law despite HCD’s findings. <N> If the <JTYPE> fails to take either course of action, or if HCD finds that the newly adopted Ordinance remains out of compliance with State ADU Law despite the <JTYPE> findings and explanations, HCD must notify the <JTYPE> and may notify the California Office of the Attorney General that the <JTYPE> is in violation of State ADU Law. <N>
 
 | Variant | Letters | Years |
 |---|---|---|
 | 1 | 72 | 2023–2026 |
-| 2 | 23 | 2025–2026 |
+| 2 | 25 | 2025–2026 |
 | 3 | 5 | 2026–2026 |
 
 How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > The <JTYPE> has two options … <N> The <JTYPE> can either **<N>)** amend the Ordinance to comply with State ADU Law <N> or **<N>)** adopt the Ordinance without changes and include findings in its resolution ~~adopting~~ **accompanying** the Ordinance that explain the … to take either course of ~~action and bring~~ **action, or if HCD finds that** the **newly adopted** Ordinance ~~into~~ **remains out of** compliance with State ADU ~~Law,~~ **Law despite the <JTYPE> findings and explanations,** HCD must notify the <JTYPE> … of State ADU Law. <N>
+
+### Group 25: 132 letters (10%), 2022–2025
+
+> HCD will consider any written response before taking further action authorized by Government Code section 65585, subdivision (j), including referral to the California Office of the Attorney General.
 
 ### Group 26: 122 letters (9%), 2022–2025
 

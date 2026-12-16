@@ -1,0 +1,21 @@
+{
+  "task": "CSTASK0028210",
+  "case_number": "ADU0009224",
+  "letter_date": "2026-10-08",
+  "jurisdiction": "Novato",
+  "letter_type": "Ordinance Findings Letter",
+  "housing_laws": "Accessory Dwelling Unit Law",
+  "statutes": "66310 | 66311.5 | 66311.7 | 66312 | 66313 | 66313.5 | 66314 | 66315 | 66316 | 66317 | 66318 | 66327",
+  "n_statutes": "12",
+  "keywords": "",
+  "n_keywords": "0",
+  "copy": "PDF",
+  "letter_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/26847a573b4953106445e40864e45a65",
+  "hcd_letter": "Novato Ordinance Findings Letter 10/08/2026",
+  "housing_law": "Accessory Dwelling Unit Law",
+  "source_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/26847a573b4953106445e40864e45a65",
+  "fetched_from": "dashboard_link",
+  "pdf_bytes": 271638,
+  "text_chars": 11261,
+  "text_empty": false
+}

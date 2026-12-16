@@ -1,0 +1,21 @@
+{
+  "task": "CSTASK0028021",
+  "case_number": "ADU0007044",
+  "letter_date": "2026-11-23",
+  "jurisdiction": "Milpitas",
+  "letter_type": "Ordinance Findings Letter",
+  "housing_laws": "Accessory Dwelling Unit Law",
+  "statutes": "66310 | 66311.5 | 66311.7 | 66312 | 66313 | 66313.5 | 66314 | 66315 | 66316 | 66317 | 66327",
+  "n_statutes": "11",
+  "keywords": "JADU | Milpitas | Ordinance",
+  "n_keywords": "3",
+  "copy": "PDF",
+  "letter_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/8387e7523b41d3106445e40864e45a08",
+  "hcd_letter": "Milpitas Ordinance Findings Letter 11/23/2026",
+  "housing_law": "Accessory Dwelling Unit Law",
+  "source_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/8387e7523b41d3106445e40864e45a08",
+  "fetched_from": "dashboard_link",
+  "pdf_bytes": 382908,
+  "text_chars": 38526,
+  "text_empty": false
+}

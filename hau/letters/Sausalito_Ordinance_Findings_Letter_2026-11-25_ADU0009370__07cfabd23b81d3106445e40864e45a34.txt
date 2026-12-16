@@ -1,0 +1,253 @@
+STATE OF CALIFORNIA – CALIFORNIA HOUSING AND HOMELESSNESS AGENCY                        GAVIN NEWSOM, Governor
+DEPARTMENT OF HOUSING AND COMMUNITY DEVELOPMENT
+DIVISION OF HOUSING POLICY DEVELOPMENT
+651 Bannon Street, 10th Floor, Suite 400
+Sacramento, CA 95811
+(916) 263-2911
+www.hcd.ca.gov
+
+
+
+
+          November 25, 2026
+
+
+
+          Matthew Mandich, Director
+          Community Development Department
+          City of Sausalito
+          420 Litho Street
+          Sausalito, CA 94965
+
+          Dear Matthew Mandich:
+
+          RE: City of Sausalito – Accessory Dwelling Unit (ADU) Eave Projections and
+              Height Allowances – Letter of Technical Assistance
+
+          This letter provides technical assistance to the City of Sausalito (City) regarding setback
+          requirements for eaves and height allowances with respect to a specific ADU
+          application.
+
+          Background
+
+          The California Department of Housing and Community Development (HCD) was
+          recently contacted by the City 1 regarding the denial of an ADU application at 426 Pine
+          Street. The applicant has appealed the denial, and HCD’s understanding is that the
+          appeal hearing is scheduled for December 1, 2026.
+
+          The project consists of a proposed 610 square-foot ADU in the rear yard (Project). HCD
+          previously wrote to the City regarding application completeness requirements and
+          applicable development standards for an earlier iteration of this project. 2 The City
+          denied the project in a letter dated October 14, 2026. The letter cited two reasons for
+          the denial: 1) eaves encroaching into the four-foot side and rear setback areas, and 2)
+          the proposed ADU height. HCD met with the City on November 5, 2026, to discuss the
+          reasons for the City’s denial and the timing of the pending appeal. HCD has reviewed
+          relevant correspondence sent by both the City and the applicant/appellant, the denial
+          letter, the applicant’s/appellant’s appeal letter, and the project plans. HCD has analyzed
+          each of the City’s bases for denial and makes the following recommendations to the
+          City.
+
+
+
+1 HCD Case number ADU0009370.
+2 “City of Sausalito – Accessory Dwelling Unit (ADU) Completeness Review and Applicable
+
+  Development Standards – Letter of Technical Assistance”, August 12, 2026.
+Matthew Mandich, Director
+Page 2
+
+
+
+      Analysis
+
+      Question 1 – Was it appropriate for the City to deny the application based on eaves
+      encroaching into four-foot side and rear setback areas?
+
+      In this case, the answer is “no,” for the reasons explained below.
+
+      As noted in HCD’s prior technical assistance letter, the proposed ADU is properly
+      classified as a detached ADU under subdivision (a)(2) of Government Code section
+      66323. It has a floor area of less than 800 square feet of livable space, and it would only
+      be connected to the main house via a breezeway that is unenclosed at ground level.
+      Subdivision (a)(2) states the City may require that the ADU “not exceed four-foot side
+      and rear yard setbacks.” 3 The portion of the City’s denial letter on setbacks is quoted
+      below:
+
+      “The proposed ADU is not permitted as it does not comply with required setbacks
+      stipulated in SMC [Sausalito Municipal Code] § 10.44.080(E)(1)(b)(i). This municipal
+      code section stipulates that one detached, new-construction ADU on a lot with a
+      proposed or existing single-family dwelling is permitted if the detached ADU provides
+      side-yard and rear-yard setbacks which are at least four feet. The proposed ADU
+      consists of a rear gutter system as well as a roof system which encroaches into the
+      required four-foot side-yard and rear-yard setbacks. The proposed ADU proposes a rear
+      yard setback of 3’-7 ½” and a side yard setback of 3’-10 ½” from the southwesterly side
+      property line. In order to correct these deficiencies, the proposed ADU will need to be
+      modified so that it is located entirely outside of the required four-foot side-yard and rear-
+      yard setbacks.”
+
+      This application led the City to interpret State ADU Law, which limits certain setback
+      requirements, but does not define the term “setback.” The dispute here concerns
+      whether the setback should be measured to any portion of the ADU structure, including
+      the eaves and gutter, as the City asserts, or to the exterior walls, as the appellant
+      asserts. Since State ADU Law does not provide a direct answer to this question, HCD
+      reviewed the Sausalito Municipal Code to see how it addresses eave encroachments.
+
+      SMC section 10.40.090 B.1. allows eaves to encroach into required setback areas as
+      follows: “The minimum yard setback may be reduced by up to 20 percent; provided, that
+      at all times a minimum setback of three feet is provided, for the following features …
+      Cornices, canopies, eaves, or any other similar architectural features, not exceeding
+      three feet.” This provision appears in Chapter 10.40 (“General Development
+      Regulations”), not in the City’s ADU ordinance. 4
+
+
+
+
+3 Gov. Code, § 66323, subd. (a)(2).
+4 The primary Sausalito Municipal Code section on ADUs is section 10.44.080.
+Matthew Mandich, Director
+Page 3
+
+
+
+      The City noted, “While SMC § 10.40.090.B includes an exception that allows roof eaves
+      to extend into setbacks, it applies only to two or more detached single-family dwelling
+      units in the R-2 and R-3 zones, and is not applicable to ADUs, which are regulated
+      under SMC 10.44.080.” However, this limitation does not appear in the text of SMC
+      section 10.40.090 itself. The appellant proposed four-foot side and rear yard setbacks,
+      measured to the exterior walls of the proposed ADU on the northwest and southwest
+      elevations. Applying the rule in section 10.40.090 B.1, eaves may encroach up to 9.6
+      inches into the setback areas, since doing so would leave more than the minimum of
+      three feet (48 inches multiplied by 0.20 equals 9.6 inches). Since the appellant’s eaves
+      and gutter would encroach at most 4.5 inches into the setback areas, the City should
+      reconsider this basis for denial on appeal and rescind this objection to the project.
+
+      The proposed ADU, including its eaves, must comply with all applicable requirements in
+      the California Building Standards Code (CBSC). These include, but are not limited to,
+      ensuring that portions of the proposed structure close to property lines have appropriate
+      fire resistance ratings. 5
+
+      Question 2 – Was it appropriate for the City to deny the application based on the
+      proposed ADU height?
+
+      In this case, the answer is “no,” for the reasons explained below.
+
+      The appellant’s exterior elevations show the ADU measures 18 feet, 8 inches in height,
+      measured from the level of the lower floor, or 18 feet, 0 inches in height from the
+      “average grade line.” State ADU Law contains the following height allowance: “A height
+      of 18 feet for a detached accessory dwelling unit on a lot with an existing or proposed
+      single family or multifamily dwelling unit that is within one-half of one mile walking
+      distance of a major transit stop or a high-quality transit corridor, as those terms are
+      defined in Section 21155 of the Public Resources Code. A local agency shall also allow
+      an additional two feet in height to accommodate a roof pitch on the accessory dwelling
+      unit that is aligned with the roof pitch of the primary dwelling unit.” 6 All parties agree that
+      the site is located within 0.5 mile walking distance of a major transit stop 7: the Sausalito
+      Ferry Terminal. 8 This leads to a point of contention: does the proposed ADU’s roof pitch
+      align with the roof pitch of the primary dwelling?
+
+      The City expressed the following position in its denial letter:
+
+      “The proposed ADU is 18’-8” in height when measured in accordance with SMC §
+      10.44.080(F)(2)(e). The proposed ADU is not eligible to be up to 20 feet in height per
+      SMC §10.44.080(F)(2)(b) since the proposed ADU does not consist of a roof pitch that
+
+5 California Residential Code, § R302.
+6 Gov. Code, § 66321, subd. (b)(3).
+7 Pub. Res. Code, § 21064.3.
+8 The terminal is located at 100 Humboldt Avenue.
+Matthew Mandich, Director
+Page 4
+
+
+
+      is aligned with the roof pitch of the primary dwelling unit. The proposed ADU consists of
+      a flat roof while the primary dwelling – as approved through building permit B2024-0769
+      – consists of a sloped multi-pitch roof.”
+
+      If the primary dwelling has more than one roof pitch, which roof pitch is the ADU
+      required to match to be eligible for the two additional feet in height? State ADU Law
+      does not address this specific question. It refers to “the roof pitch of the primary dwelling
+      unit,” which is ambiguous in cases such as this where there are multiple roof pitches.
+      The proposed ADU’s roof has a pitch (i.e., slope) of 0.25 inches / 12 inches or
+      approximately 2 percent. Although not shown on the ADU roof plan, in the course of
+      HCD’s diligence and research regarding this case, HCD confirmed that this matches the
+      pitch of the balcony adjacent to the ADU, which is part of the main house. This balcony
+      is formed by an area where a portion of the exterior wall on the third floor of the house is
+      recessed behind the exterior wall on the second and first floors. Thus, the balcony is
+      part of the roof of the house, covering an enclosed portion of the second floor, but is not
+      part of uppermost portion of the roof over the third floor.
+
+      The legislative intent behind the allowance for two additional feet is to facilitate ADU
+      construction and allow maximum flexibility in ADU design while maintaining a consistent
+      appearance, where nearby roofs have the same slope. This is demonstrated in Senate
+      Bill 897 (Chapter 664, Statutes of 2022), which added the height allowance in question
+      to State ADU Law. The August 25, 2022, bill analysis notes, “To encourage the
+      production of more ADUs and eliminate barriers to development, this bill increases the
+      height limitation for ADUs under certain circumstances.” In this case, the ADU roof is
+      proposed to match the slope of the portion of the main house’s roof closest to it, on the
+      balcony roof segment directly opposite. In cases where the primary dwelling has more
+      than one pitch, State ADU Law does not require the ADU to match the predominant roof
+      pitch on the main house. Instead, the applicant may choose the roof pitch on the
+      primary dwelling that the ADU will match.
+
+      The appellant also pointed out that the City employs two different definitions of building
+      height. One in SMC section 10.40.060 (B) (“Height Requirements” under “General
+      Development Regulations”) and the other in SMC section 10.44.080 (F)(2)(e)
+      (“Accessory Dwelling Units”). The former definition is in essence: “the vertical distance
+      from the average level of the natural ground surface under the building to the highest
+      point of the building or structure.” The latter definition states: “For purposes of this
+      subsection F.2, height is measured from existing legal grade or the level of the lowest
+      floor, whichever is lower, to the peak of the structure.” State ADU Law does not provide
+      a definition of building height, but the CBSC, which non-manufactured ADUs must
+      comply with, does provide a definition. The CBSC definition is similar to the definition in
+      SMC section 10.40.060: “the vertical distance from grade plane to the average height of
+      the highest roof surface.” 9 The appellant’s exterior elevations show that the ADU’s
+
+9 See definitions of “height, building” and “grade plane” in California Building Code, § 202. The
+
+ grade plane considers the average finished ground level around the building.
+Matthew Mandich, Director
+Page 5
+
+
+
+      height is only 18 feet, 0 inches, when measured from average ground level. It is
+      concerning that the City has adopted two different definitions of building height and
+      applied the stricter definition for ADU purposes only. The ADU height definition is
+      stricter, meaning it is more likely to conflict with height limits, because it does not
+      consider the average ground level around the structure.
+
+      On the appeal, the City should reconsider the basis for denial based on the height of
+      the ADU and rescind this objection to the project.
+
+      Conclusion
+
+      HCD appreciates the City’s efforts to process a challenging ADU application that
+      requires interpreting State ADU Law. HCD respectfully disagrees with the City’s bases
+      for denial based on eave encroachments and height in this case and urges the City to
+      reconsider the denial on appeal, for the reasons stated in this letter. Doing so would
+      reflect well on the City’s commitment to serve the public interest by enabling needed
+      housing while protecting public health and safety.
+
+      HCD remains committed to supporting the City in facilitating housing at all income levels
+      and hopes the City finds this clarification helpful. In addition, HCD has enforcement
+      authority over State ADU Law, among other state housing laws. 10 Accordingly, HCD
+      may review local government actions to determine consistency with these laws. If HCD
+      finds that a jurisdiction is in violation of state law, HCD may notify the California Office of
+      the Attorney General. HCD requests a written response from the City by December 25,
+      2026, indicating how the City plans to implement the guidance provided in this letter. If
+      you have any questions about this letter or require additional technical assistance,
+      please contact David Barboza at David.Barboza@hcd.ca.gov.
+
+      Sincerely,
+
+
+
+
+      Jamie Candelaria
+      Section Chief, ADU Policy
+      Housing Accountability Unit
+
+
+
+
+10 Gov. Code, § 65585, subd. (j).

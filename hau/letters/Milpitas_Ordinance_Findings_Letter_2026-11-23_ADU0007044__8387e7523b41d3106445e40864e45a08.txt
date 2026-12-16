@@ -1,0 +1,586 @@
+STATE OF CALIFORNIA – CALIFORNIA HOUSING AND HOMELESSNESS AGENCY                           GAVIN NEWSOM, Governor
+DEPARTMENT OF HOUSING AND COMMUNITY DEVELOPMENT
+DIVISION OF HOUSING POLICY DEVELOPMENT
+651 Bannon Street, 10th Floor, Suite 400
+Sacramento, CA 95811
+(916) 263-2911
+www.hcd.ca.gov
+
+
+
+
+          November 23, 2026
+
+
+
+          Jay Lee, Director
+          Planning and Neighborhood Services
+          City of Milpitas
+          455 East Calaveras Boulevard
+          Milpitas, CA 95035
+
+          Dear Jay Lee:
+
+          RE: Review of Milpitas’ Accessory Dwelling Unit (ADU) Ordinance under State
+              ADU Law (Gov. Code, §§ 66310–66342)
+
+          Thank you for submitting the City of Milpitas (City) ADU Ordinance No. 38.858
+          (Ordinance), adopted September 2, 2025, to the California Department of Housing and
+          Community Development (HCD). The Ordinance was received on November 25, 2025.
+          HCD has reviewed the Ordinance and submits these written findings pursuant to
+          Government Code section 66326, subdivision (a). HCD finds that the Ordinance fails to
+          comply with State ADU Law in the manner noted below. Pursuant to Government Code
+          section 66326, subdivision (b)(1), the City has up to 30 days to respond to these
+          findings. Accordingly, the City must provide a written response to these findings no later
+          than December 23, 2026, with a plan to either amend the current ordinance or adopt a
+          resolution with findings. 1 Responses should be submitted formally on agency letterhead.
+
+          Please note, recent legislation amended State ADU Law. Language relevant to these
+          changes should be incorporated into the Ordinance as it is updated. The following bills
+          are relevant to State ADU Law:
+
+               •    SB 1196 (Chapter 684, Statutes of 2026) was adopted on September 27, 2026,
+                    and goes into effect on January 1, 2027. It requires the California Public Utilities
+                    Commission to come up with timelines for electrical corporations to energize
+                    "small energization projects" by the end of September 2027. An earlier version of
+                    the bill mentioned ADUs specifically, but the final version does not.
+
+          The Ordinance addresses many statutory requirements; however, HCD finds that the
+          Ordinance does not comply with State ADU Law as follows:
+
+
+
+
+1 Gov. Code, § 66326, subd. (b)(2)(B).
+Jay Lee, Director
+Page 2
+
+
+
+         1. Section C.10.030 C.1. – Unit Allowance with a Single-Family Primary Dwelling –
+            The Ordinance states: “On lots with an existing or proposed single-family dwelling,
+            up to one attached ADU, one detached ADU, and one JADU shall be allowed.”
+            However, Government Code section 66323 provides, “Notwithstanding Sections
+            66314 to 66322, inclusive, a local agency shall ministerially approve an
+            application for a building permit within a residential or mixed-use zone to create
+            any of the following units, or any combination of the following units:” and goes on
+            to list, in the context of a single-family primary dwelling, one conversion ADU, one
+            junior accessory dwelling unit (JADU), and one detached ADU which may be
+            limited to 800 square feet of livable space. 2 However, AB 956 amends
+            Government Code section 66323 with regard to unit combinations, effective
+            January 1, 2027. As amended, subdivision (a)(2) of Government Code section
+            66323, will allow for two detached ADUs, which may be limited to 800 square feet
+            of livable space. If an applicant applies for both detached ADUs pursuant to
+            subdivision (a)(2) on a lot, the City is not required to permit a JADU on that lot. 3
+            Government Code section 66314 also contains a separate authorization for
+            ADUs, in which, “The accessory dwelling unit is either attached to, or located
+            within, the proposed or existing primary dwelling, including attached garages,
+            storage areas or similar uses, or an accessory structure or detached from the
+            proposed or existing primary dwelling and located on the same lot as the
+            proposed or existing primary dwelling, including detached garages,”4 and requires
+            ministerial review of such applications. 5 State ADU Law allows applicants to
+            combine at least one ADU under section 66314 6 with the ADUs and JADU
+            permitted with a single-family dwelling under section 66323, but the Ordinance is
+            more restrictive in the combination of units that it allows. The City must amend the
+            Ordinance to allow 1) at least one ADU under section 66314 and 2) one
+            conversion ADU, one JADU and two detached ADUs under section 66323, except
+            that the City is not required to permit a JADU on a property developed with two
+            detached ADUs permitted under subdivision (a)(2) of section 66323.
+
+         2. Section C.10.030 C.2. – Unit Allowance with a Multifamily Primary Dwelling – The
+            Ordinance states: “On lots with existing or proposed attached multi-family
+            dwellings, the following shall be allowed: a. On a lot with an existing multi-family
+            dwelling, up to eight detached ADUs, provided the total number of ADUs do not
+            exceed the number of existing units on the lot; or b. On a lot with a proposed
+            multi-family dwelling, up to two detached ADUs; and c. Livable space, as defined
+            by California Government Code section 66313(e), within the existing main
+            structure may be converted to one or more ADUs provided that the maximum
+            number of such ADUs shall not exceed 25 percent of the number of multi-family
+
+2 Gov. Code, § 66323, subds. (a)(1) and (a)(2).
+3 Gov. Code, § 66323, subds. (a)(2) and (b) as amended by AB 956 of 2026.
+4 Gov. Code, § 66314, subd. (d)(3).
+5 Gov. Code, § 66317, subd. (a)(1).
+6 This ADU may be detached, attached, or a conversion.
+Jay Lee, Director
+Page 3
+
+
+
+            units, and each ADU complies with Building Code standards.” However, as noted
+            in Finding 1, Government Code sections 66323 and 66314 create separate
+            pathways to permit ADUs and require ministerial review of ADU applications
+            under both pathways. 7 The Ordinance comes close to describing the ADU
+            combination permitted under section 66323, except that conversion ADUs under
+            section 66323 must be “within the portions of existing multifamily dwelling
+            structures that are not used as livable space.” However, the Ordinance fails to
+            allow at least one ADU under section 66314 in combination with the conversion
+            and detached ADUs authorized by section 66323. The City must amend the
+            Ordinance to 1) allow at least one ADU under section 66314 to be combined with
+            the ADUs authorized with a multifamily primary dwelling under section 66323 and
+            2) note that multifamily conversion ADUs under section 66323 must be within non-
+            livable space. 8
+
+         3. C.10.030 D.1. – Permits Required – The Ordinance states: “ADUs and JADUs
+            require a Building Permit only, except an ADU that does not comply with the
+            standards of this Subsection may be allowed with the approval of a Minor Site
+            Development Permit approval subject to the finding that the ADU complies with
+            Subsection C.10.030.H (Minimum Standards for ADUs Requiring Minor Site
+            Development Permit Approval).” However, Government Code section 66316
+            provides: “An existing accessory dwelling unit ordinance governing the creation of
+            an accessory dwelling unit by a local agency or an accessory dwelling ordinance
+            adopted by a local agency shall provide an approval process that includes only
+            ministerial provisions for the approval of accessory dwelling units and shall not
+            include any discretionary processes, provisions, or requirements for those units,
+            except as otherwise provided in this article.” The Minor Site Development Permit
+            is a discretionary permit because some of its required findings are subjective. For
+            example, Milpitas Municipal Code section C.10.030 H states “Windows and doors
+            shall not have a direct line of sight to an adjoining residential property” and section
+            D.4.020 F states “The proposed siting, form, and architectural style of single-
+            family residential, commercial, and industrial developments are appropriate for the
+            project site and surroundings and create a visually cohesive design.” If the
+            Ordinance were fully compliant with State ADU Law and the City denied an
+            application for an ADU that did not comply with the Ordinance, it would be
+            acceptable to offer a discretionary permit as an alternative pathway to approval.
+            However, the Ordinance is not fully compliant with State ADU Law. Therefore, the
+            City may not require a Minor Site Development Permit for an ADU or JADU
+            application until such time as it adopts a compliant ADU ordinance, and then only
+            for applications that are properly denied in a ministerial review process.
+
+
+
+7 Gov. Code, §§ 66314, subd. (d)(3); 66317, subd. (a)(1); 66323, subds. (a)(3) and (a)(4).
+8 The requirement for multifamily conversion ADUs to be within non-livable space applies under
+
+ section 66323 only, not under section 66314.
+Jay Lee, Director
+Page 4
+
+
+
+            Furthermore, HCD requests clarification regarding whether the City intended to
+            refer to “this Subsection” (C.10.030 D.) or to section C.10.030 as a whole.
+
+         4. C.10.030 D.2. – Review Process – The Ordinance states: “When an ADU or
+            JADU only requires a Building Permit consistent with Subsection C.10.030.D.1
+            (Permits Required), the following ministerial review shall apply” and goes on to
+            describe timeframes for approval or denial of a complete application. However,
+            the corresponding sections of State ADU Law9 go into more detail about
+            requirements for the permitting process, including application completeness
+            determinations, resubmittals, and appeals. In particular it states: “If a permit
+            application is determined to be incomplete under paragraph (2) of subdivision (a)
+            or denied under paragraph (3) of subdivision (a), the permitting agency shall
+            provide a process for the applicant to appeal that decision in writing to the
+            governing body of the agency or, if there is no governing body, to the director of
+            the agency, as provided by that agency. A city or county shall provide that the
+            right of appeal is to the governing body or, at their option, the planning
+            commission, or both.”10 The City must amend the Ordinance to provide for a local
+            appeals process in the event that an ADU or JADU application is deemed
+            incomplete or denied. The City must also comply with all procedural requirements
+            of State ADU Law in practice and should amend the Ordinance to incorporate the
+            other missing details on completeness determinations and resubmittals from
+            Government Code sections 66317 and 66335.
+
+         5. C.10.030 D.2.b. – Review Process – The Ordinance states: “When an application
+            to create an ADU or JADU is submitted with a permit application to create a new
+            single-family dwelling on the lot, the City may delay acting on the permit
+            application for the ADU or JADU until the City acts on the permit application to
+            create the new single-family dwelling, but the application to create the ADU or
+            JADU shall be considered ministerially without discretionary review or a hearing.”
+            However, the corresponding section of State ADU Law states: “If the permit
+            application to create or serve an accessory dwelling unit is submitted with a permit
+            application to create a new single-family or multifamily dwelling on the lot, the
+            permitting agency may delay approving or denying the permit application for the
+            accessory dwelling unit until the permitting agency approves or denies the permit
+            application to create the new single-family or multifamily dwelling, but the
+            application to create or serve the accessory dwelling unit shall be considered
+            without discretionary review or hearing.”11 HCD notes that the Ordinance’s
+            phrases “acting on” and “acts on” are properly defined as approving or denying
+            the application in section C.10.030 D.2.a. In the case of an ADU application, this
+            part of the Ordinance should apply regardless of whether the primary dwelling is
+            single-family or multifamily, unless the City would like to waive its right to delay
+
+9 Gov. Code, §§ 66317 and 66335.
+10 Gov. Code, § 66317, subd. (d)(1). See also Gov. Code, § 66335, subd. (e)(1).
+11 Gov. Code, §§ 66317, subd. (a)(3); 66335, subd. (a)(4).
+Jay Lee, Director
+Page 5
+
+
+
+            approving or denying an ADU application until an application for a multifamily
+            primary dwelling is approved. The City should amend this part of the Ordinance to
+            clarify that it applies with either a single-family or a multifamily primary dwelling.
+
+         6. C.10.030 D.3.a. – Impact Fees – The Ordinance states: “No impact fees shall be
+            imposed on a JADU or an ADU less than 750 square feet in size.” However, State
+            ADU Law includes a different limit on impact fees: “A local agency, special district,
+            or water corporation shall not impose any impact fee upon the development of an
+            accessory dwelling unit that has 750 square feet of interior livable space or less or
+            a junior accessory dwelling unit that has 500 square feet of interior livable space
+            or less.” 12 The Ordinance exempts ADUs of less than 750 square feet from impact
+            fees, whereas State ADU Law exempts ADUs of 750 square feet or less from
+            impact fees and indicates that the floor area to be measured for this purpose is
+            the livable space. 13 The City must amend the Ordinance to 1) exempt ADUs of
+            750 square feet or less from impact fees and 2) clarify that the floor area
+            measured for this purpose is the ADU’s livable space.
+
+         7. C.10.030 D.3.a. – Impact Fees – The Ordinance states: “Impact fees charged for
+            ADUs greater than or equal to 750 square feet shall be charged proportionately in
+            relation to the square footage of the primary unit (e.g., the floor area of the ADU,
+            divided by the floor area of the primary dwelling, times the typical fee amount
+            charged for a new dwelling).” However, building on Finding 6, State ADU Law
+            includes a different limit on impact fees: “Any impact fees charged for an
+            accessory dwelling unit that has more than 750 square feet of interior livable
+            space shall be charged proportionately in relation to the square footage of the
+            primary dwelling unit.” 14 The Ordinance imposes impact fees on ADUs of exactly
+            750 square feet, whereas State ADU Law exempts such ADUs from impact fees
+            and requires that the floor area used to determine the impact fees for ADUs larger
+            than 750 square feet be the livable space. The City must amend the Ordinance to
+            1) exempt ADUs of exactly 750 square feet from impact fees and 2) clarify that the
+            floor area measured for this purpose is the ADU’s livable space.
+
+         8. C.10.030 D.3.a. – Impact Fees and SB 1117 – SB 1117 of 2026 amends
+            Government Code section 66311.5, subdivision (c), regarding impact fees,
+            effective January 1, 2027. For the first two ADUs on a property that are larger
+            than 750 square feet of livable space, the impact fee calculation shall be based
+            “only on the area in excess of 750 square feet of interior livable space.” For
+            example, an ADU with 1,000 square feet of livable space would be treated as
+            having only 250 square feet of livable space for purposes of calculating impact
+            fees, reflecting the subtraction of 750 square feet. The Ordinance does not
+            include this provision because it was adopted before SB 1117 was signed into
+
+12 Gov. Code, § 66311.5, subd. (c)(1).
+13 As the Ordinance notes elsewhere, “livable space” is defined in Gov. Code, § 66313, subd. (e).
+14 Gov. Code, § 66311.5, subd. (c)(1).
+Jay Lee, Director
+Page 6
+
+
+
+            law. The City must amend the Ordinance to acknowledge the discounting of
+            impact fees required by SB 1117.
+
+         9. C.10.030 D.3.e. – Connection Fees – The Ordinance states: “These charges
+            [connection fees and/or capacity charges] shall be proportionate to the burden
+            imposed by the ADU on the water or sewer system based upon either its size or
+            number of plumbing fixtures as determined by the City.” However, State ADU Law
+            provides: “the connection may be subject to a connection fee or capacity charge
+            that shall be proportionate to the burden of the proposed accessory dwelling unit,
+            based upon either its square feet or the number of its drainage fixture unit (DFU)
+            values, as defined in the Uniform Plumbing Code.”15 The Ordinance is not aligned
+            with State ADU Law here because the sum of DFU values for an ADU is based
+            both on the types and quantifies of plumbing fixtures. 16 The City must amend the
+            Ordinance to use the same language as State ADU Law with regard to DFU
+            values.
+
+         10. C.10.030 E.1. – Separate Conveyance – The Ordinance states: “An ADU or JADU
+             may be rented, but no ADU and JADU may be sold or otherwise conveyed
+             separately from the primary dwelling unit, nor shall the lot containing the ADU or
+             JADU be subdivided, unless the property was built or developed by a qualified
+             nonprofit corporation and all provisions of California Government Code section
+             66341 are met.” However, other state housing laws, including the Starter Home
+             Revitalization Act and SB 9 (Chapter 162, Statutes of 2021) as amended, allow
+             properties developed with ADUs or a JADU to be subdivided when certain
+             conditions are met. 17 State ADU Law also allows, but does not require, the City to
+             permit ADUs to be sold separately as part of a condominium subdivision pursuant
+             to Government Code section 66342. The City must amend the Ordinance to note
+             that a lot developed with an ADU or a JADU may be subdivided when the
+             subdivision is permissible under state law. The City should also consider
+             amending the Ordinance to allow ADU condominium subdivisions.
+
+         11. C.10.030 E.5. – Design Standards – The Ordinance states: “An ADU or JADU that
+             is accessory to a single-family dwelling must comply with the objective design
+             standards applicable to single-family homes in Section C.10.210 (Single-Family
+             Dwelling), unless those standards are precluded by state law.” However,
+             Government Code section 66323 states: “A local agency shall not impose any
+             objective development or design standard that is not authorized by this section
+             upon any unit that meets the requirements of any of paragraphs (1) to (4),
+             inclusive, of subdivision (a).” 18 Some of the referenced standards in section
+             C.10.210 are not appropriate to apply to ADUs or JADUs under section 66323,
+
+15 Gov. Code, § 66311.5, subd. (e).
+16 See California Plumbing Code, Table 702.1.
+17 Gov. Code, §§ 66499.41 and 66411.7.
+18 Gov. Code, § 66323, subd. (b).
+Jay Lee, Director
+Page 7
+
+
+
+            including subsections C (“Limits on Blank Walls”), D.1. (“Orientation”), D.2.
+            (“Protection”), E (“Privacy”), F (“Street-Facing Façade Design”), and G.3 (“Building
+            Materials”). The City must amend the Ordinance to note that subsections C, D, E,
+            F, and G.3 of section C.10.210 do not apply to ADUs permitted under
+            Government Code section 66323.
+
+         12. C.10.210 F – Street-Facing Façade Design – The Ordinance states: “All street-
+             facing buildings facades must be designed at an equivalent design level to the
+             primary facade in the extent of building articulation, level of detail, and quality of
+             exterior materials, and consistent with the color scheme of the primary facade.”
+             However, with respect to ADUs reviewed under Government Code section 66314,
+             State ADU Law requires development standards to be objective and defines
+             objective standards as: “standards that involve no personal or subjective judgment
+             by a public official and are uniformly verifiable by reference to an external and
+             uniform benchmark or criterion available and knowable by both the development
+             applicant or proponent and the public official prior to submittal.” 19 The standard is
+             not objective due to phrases such as “equivalent design level” and “quality of
+             exterior materials,” which are subject to multiple reasonable interpretations. The
+             City must amend the Ordinance to either exempt all ADUs from this provision,
+             make it objective, or delete it.
+
+         13. C.10.030 E.6. – Fire Sprinklers – The Ordinance states: “ADUs and JADUs shall
+             not be required to include fire sprinklers if they are not required for the primary
+             residence.” However, Government Code section 66314 requires an ADU
+             ordinance to: “comply with all of the following […] (12) Accessory dwelling units
+             shall not be required to provide fire sprinklers if they are not required for the
+             primary residence. The construction of an accessory dwelling unit shall not trigger
+             a requirement for fire sprinklers to be installed in the existing primary dwelling.”20
+             The Ordinance is missing the part of State ADU Law which indicates an ADU
+             does not trigger fire sprinkler requirements in an existing primary dwelling, even
+             though this content is required in an ADU ordinance. The City must amend the
+             Ordinance to include the full provision on fire sprinklers.
+
+            While ADUs shall not be required to provide fire sprinklers if they are not required
+            for the primary residence, and the construction of an ADU may not trigger the
+            requirement for fire sprinklers to be installed in the existing primary dwelling,
+            Government Code section 66314, subdivision (d)(8) requires ADUs to follow local
+            building code requirements, including local building code requirements for other
+            fire and life safety standards. Government Code section 66314, subdivision
+            (d)(12) and section 66323, subdivision (d) do not prohibit local agencies from
+
+
+
+19 Gov. Code, §§ 66313, subd. (i); 66314, subd. (b)(1).
+20 Gov. Code, § 66314, subd. (d)(12).
+Jay Lee, Director
+Page 8
+
+
+
+            requiring other fire mitigation or life safety standards as applicable to non-
+            sprinklered buildings to ADUs constructed without fire sprinklers.
+
+         14. C.10.030 E.9. – Deed Restrictions – The Ordinance states: “A deed restriction
+             shall be recorded against the lot containing the ADU or JADU with the Santa
+             Clara County recorder's office prior to issuance of any certificate of occupancy for
+             the ADU or JADU.” However, Government Code section 66315 provides: “Section
+             66314 establishes the maximum standards that a local agency shall use to
+             evaluate a proposed accessory dwelling unit on a lot that includes a proposed or
+             existing single-family dwelling. No additional standards, other than those provided
+             in Section 66314, shall be used or imposed, including an owner-occupant
+             requirement, except that a local agency may require that the property may be
+             used for rentals of terms 30 days or longer.” A deed restriction may not be
+             required as a condition of approval of an ADU, unless the ADU is being sold
+             separately from the primary dwelling. 21 For a JADU, the City may require a deed
+             restriction, but State ADU Law limits the contents of the deed restriction to: “(1) A
+             prohibition on the sale of the junior accessory dwelling unit separate from the sale
+             of the single-family residence, including a statement that the deed restriction may
+             be enforced against future purchasers. (2) A restriction on the size and attributes
+             of the junior accessory dwelling unit that conforms with this article.”22 The
+             Ordinance requires the deed restriction to contain more information, by
+             incorporating all requirements in section C.10.030 into the deed restriction. The
+             City must amend the Ordinance to 1) remove the requirement for ADUs which are
+             not sold separately and 2) limit the required contents of the JADU deed restriction
+             to those described in subdivision (c) of Government Code section 66333.
+
+         15. C.10.030 F.1.a. – Detached ADU Floor Area – The Ordinance states: “The total
+             floor area of a detached ADU shall not exceed 1,200 square feet.” However,
+             Government Code section 66323 provides: “A local agency shall not impose any
+             objective development or design standard that is not authorized by this section
+             upon any unit that meets the requirements of any of paragraphs (1) to (4),
+             inclusive, of subdivision (a).” 23 While setting a maximum floor area of 1,200
+             square feet is consistent with State ADU Law for ADUs approved under
+             Government Code section 66314 24 and subdivision (a)(2) of Government Code
+             section 66323, it is not consistent with State ADU Law for multifamily detached
+             ADUs under subdivision (a)(4) of Government Code section 66323. This is the
+             case because nothing in subdivision (a)(4) authorizes a maximum floor area, and
+             subdivision (b) prohibits development standards from other code sections from
+             being applied ADUs permitted under section 66323. The City must amend the
+
+
+21 Gov. Code, § 66341, subd. (b).
+22 Gov. Code, § 66333, subd. (c).
+23 Gov. Code, § 66323, subd. (b).
+24 Gov. Code, § 66314, subd. (d)(5).
+Jay Lee, Director
+Page 9
+
+
+
+            Ordinance to note that ADUs permitted under subdivision (a)(4) of Government
+            Code section 66323 are not subject to a maximum floor area.
+
+         16. C.10.030 F.1.b. – 50 Percent Rule – The Ordinance states: “The total floor area of
+             an attached ADU shall not exceed 50 percent of the existing primary dwelling;
+             however, this standard shall not prevent an attached ADU from being less than
+             800 square feet.” However, State ADU Law provides: “a local agency shall not
+             establish by ordinance […] (2) A maximum square footage requirement for either
+             an attached or detached accessory dwelling unit that is less than either of the
+             following: (A) Eight hundred fifty square feet of interior livable space. (B) One
+             thousand square feet of interior livable space for an accessory dwelling unit that
+             provides more than one bedroom.”25 The Ordinance establishes a maximum floor
+             area by percentage but does not allow an ADU of at least 850 or 1,000 square
+             feet of interior livable space. The City must amend the Ordinance so that this
+             standard does not limit an ADU to less than 850 or 1,000 square feet of livable
+             space, depending on the number of bedrooms in the ADU.
+
+         17. C.10.030 F.2.a. – Front Setbacks – The Ordinance states: “Front setbacks shall
+             be a minimum of eight feet unless exempt consistent with C.10.030.F.6 (Other
+             Standards).” However, State ADU Law provides, in Government Code section
+             66323: “A local agency shall not impose any objective development or design
+             standard that is not authorized by this section upon any unit that meets the
+             requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).” 26 The
+             Ordinance does not acknowledge that all ADUs approved under section 66323
+             are exempt from front setback requirements, not just those that are up to 800
+             square feet as indicated in the referenced exemption. 27 The City must amend the
+             Ordinance to note that all ADUs under Government Code section 66323 are
+             exempt from front setback requirements.
+
+         18. C.10.030 F.2.b. – Setbacks – The Ordinance states: “Minimum side and rear
+             setbacks shall be four feet or the setback for the applicable zone, whichever is
+             less.” However, State ADU Law provides: “No setback shall be required for an
+             existing living area or accessory structure or a structure constructed in the same
+             location and to the same dimensions as an existing structure that is converted to
+             an accessory dwelling unit or to a portion of an accessory dwelling unit, and a
+             setback of no more than four feet from the side and rear lot lines shall be required
+             for an accessory dwelling unit that is not converted from an existing structure or a
+             new structure constructed in the same location and to the same dimensions as an
+             existing structure.” Although the Ordinance captures part of the exemption from
+             setback requirements for ADUs built in the same location and to the same
+
+25 Gov. Code, § 66321, subd. (b)(2).
+26 Gov. Code, § 66323, subd. (b).
+27 As noted in Finding 15, ADUs detached from a multifamily dwelling may be larger than 800 square
+
+  feet per Gov. Code, § 66323, subd. (a)(4).
+Jay Lee, Director
+Page 10
+
+
+
+            dimensions in section C.10.030 F.2.c, it does not fully capture the exemption from
+            setback requirements for conversion ADUs. The City must amend the Ordinance
+            to acknowledge that spaces “converted to” an ADU are exempt from setback
+            requirements.
+
+         19. C.10.030 F.4.a. – Off-Street Parking Requirements – The Ordinance states: “One
+             off-street parking space must be provided for each ADU,” and then lists several
+             exceptions. However, State ADU Law provides: “Parking requirements for
+             accessory dwelling units shall not exceed one parking space per accessory
+             dwelling unit or per bedroom, whichever is less.” 28 Some ADUs have zero
+             bedrooms because they are efficiency units, where the sleeping area is part of a
+             larger primary room. Thus, ADU efficiency units are not required to provide off-
+             street parking. The City must amend the Ordinance to note this exception or
+             include the statutory language, “one parking space per accessory dwelling unit or
+             per bedroom, whichever is less.”
+
+         20. C.10.030 F.5. – Design Standards – The Ordinance states: “The following
+             standards may only apply to the extent allowed by state law,” and then describes
+             four standards with the titles “Location,” “Garage conversions,” “Fencing and
+             screening,” and “Colors and materials.” However, Government Code section
+             66323 provides: “A local agency shall not impose any objective development or
+             design standard that is not authorized by this section upon any unit that meets the
+             requirements of any of paragraphs (1) to (4), inclusive, of subdivision (a).” 29 The
+             standards in subsection F.5 are not permissible for ADUs under Government
+             Code section 66323 with the exception that for a garage conversion ADU, the City
+             may require compliance with local building standards with regard to removing and
+             replacing the garage door. The standard titled “Location” states: “A newly
+             constructed detached ADU shall be located behind the street facing façade of the
+             primary unit.” For ADUs reviewed under Government Code section 66314,
+             “Location” potentially contradicts certain limits on development standards in State
+             ADU Law, including limits on side yard setback requirements to four feet on
+             corner lots, and the allowance for certain ADUs to be located in the front yard
+             setback. 30 The City must amend the Ordinance to 1) remove the standard titled
+             “Location” and 2) note that the standards titled “Garage conversions,” “Fencing
+             and screening,” and “Colors and materials” do not apply to ADUs under
+             Government Code section 66323, except that garage conversion ADUs must
+             comply with all applicable building standards related to modifying the garage
+             doorway.
+
+         21. C.10.030 F.7. – ADU Owner-Occupancy – The Ordinance states: “ADUs shall not
+             be subject to owner occupancy requirements.” However, Government Code
+
+28 Gov. Code, § 66314, subd. (d)(10)(A).
+29 Gov. Code, § 66323, subd. (b).
+30 Gov. Code, §§ 66314, subd. (d)(7); 66321, subd. (b)(3).
+Jay Lee, Director
+Page 11
+
+
+
+            section 66341 includes: “A requirement that the qualified buyer occupy the
+            accessory dwelling unit or primary dwelling as the buyer’s principal residence.”
+            The Ordinance is correct here with regard to typical ADUs, which are not sold
+            separately. However, in the special case of an ADU that is sold separately to a
+            qualified buyer under Government Code section 66341, there is an owner-
+            occupancy requirement. The City must amend the Ordinance to note the
+            exception.
+
+         22. C.10.030 G.1. – JADU Owner-Occupancy – The Ordinance states: “JADUs shall
+             be subject to an owner-occupancy requirement,” and notes exceptions, “if the
+             property is entirely owned by another governmental agency, land trust, or housing
+             organization.” However, a recent amendment to State ADU Law has narrowed the
+             owner-occupancy requirement: “Owner-occupancy shall not be required if the
+             junior accessory dwelling unit has separate sanitation facilities, or if the owner is
+             another governmental agency, land trust, or housing organization.” 31 The
+             Ordinance does not acknowledge that JADU owner-occupancy is not required if
+             the JADU has its own sanitation facilities (i.e., bathroom). The City must amend
+             the Ordinance to note this exception.
+
+         23. Chapter E.4. – JADU Definition – The Ordinance’s definition of a JADU includes:
+             “no more than 500 square feet in size.” However, in defining a JADU, Government
+             Code section 66313 provides: “a unit that is no more than 500 square feet of
+             interior livable space in size.” 32 The Ordinance is missing the qualifier “livable
+             space” with respect to “500 square feet.” The City must amend the Ordinance to
+             clarify that a JADU is limited to 500 square feet of interior livable space.
+
+         24. Missing Required Standards – State ADU Law requires an ADU ordinance to
+             include certain contents, some of which are missing from the Ordinance. 33 The
+             missing contents include the following subdivisions of Government Code section
+             66314: (d)(8) regarding changes in occupancy, (d)(9) regarding ADUs on septic
+             systems, and (e) regarding concurrent permitting of garage demolition and a
+             replacement ADU structure. The City must amend the Ordinance to include the
+             required language.
+
+      The City has two options in response to this letter. 34 The City can either 1) amend the
+      Ordinance to comply with State ADU Law35 or 2) adopt the Ordinance without changes
+      and include findings in its resolution accompanying the Ordinance that explain the
+      reasons the City believes that the Ordinance complies with State ADU Law despite
+
+
+31 Gov. Code, § 66333, subd. (b).
+32 Gov. Code, § 66313, subd. (d).
+33 Gov. Code, § 66314.
+34 Gov. Code, § 66326, subd. (c)(1).
+35 Gov. Code, § 66326, subd. (b)(2)(A).
+Jay Lee, Director
+Page 12
+
+
+
+      HCD’s findings. 36 If the City fails to take either course of action, or if HCD finds that the
+      newly adopted Ordinance remains out of compliance with State ADU Law despite the
+      City’s findings and explanations, HCD must notify the City and may notify the California
+      Office of the Attorney General that the City is in violation of State ADU Law. 37
+
+      HCD appreciates the City’s efforts in the preparation and adoption of the Ordinance and
+      welcomes the opportunity to assist the City in fully complying with State ADU Law.
+      Please feel free to contact David Barboza at David.Barboza@hcd.ca.gov if you have
+      any questions or wish to discuss any of HCD’s findings.
+
+
+      Sincerely,
+
+
+
+
+      Jamie Candelaria
+      Section Chief, ADU Policy
+      Housing Accountability Unit
+
+
+
+
+36 Gov. Code, § 66326, subd. (b)(2)(B).
+37 Gov. Code, § 66326, subd. (c)(1).

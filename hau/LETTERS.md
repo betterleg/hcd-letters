@@ -1,6 +1,6 @@
 # HCD Technical Assistance and Enforcement Letters
 
-1,419 letters from HCD's Housing Accountability Unit, from the [Technical Assistance and Enforcement Letters Dashboard](https://www.hcd.ca.gov/hau/enforcement-letters). 1,402 have their full text in [`letters/`](letters/). Updated automatically; see [CHANGES.md](CHANGES.md) for what changed in the latest run.
+1,419 letters from HCD's Housing Accountability Unit, from the [Technical Assistance and Enforcement Letters Dashboard](https://www.hcd.ca.gov/hau/enforcement-letters). 1,406 have their full text in [`letters/`](letters/). Updated automatically; see [CHANGES.md](CHANGES.md) for what changed in the latest run.
 
 Search the text with GitHub's search box ("In this repository"), e.g. `65915 path:hau/letters`.
 
@@ -24,7 +24,7 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 |---|---|
 | Letter of Inquiry | 372 |
 | Technical Assistance Letter | 341 |
-| Ordinance Findings Letter | 238 |
+| Ordinance Findings Letter | 239 |
 | Technical Assistance Letter - Repeal Request | 211 |
 | Notice of Violation | 79 |
 | Housing Element Findings of Noncompliance/ Corrective Action | 46 |
@@ -36,7 +36,6 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 | Recertification of Housing Element Compliance | 12 |
 | Technical Assistance Letter - Substantially Compliant Ordinance | 10 |
 | Determination Letter | 5 |
-| --Select Please-- | 1 |
 
 ## By housing law
 
