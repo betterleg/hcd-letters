@@ -1,0 +1,21 @@
+{
+  "task": "CSTASK0028178",
+  "case_number": "HAU0003602",
+  "letter_date": "2026-12-09",
+  "jurisdiction": "Palo Alto",
+  "letter_type": "Technical Assistance Letter",
+  "housing_laws": "Accessory Dwelling Unit Law | Density Bonus Law",
+  "statutes": "65915(f) | 65915(o)(6) | 65915(o)(9)(A) | 66319",
+  "n_statutes": "4",
+  "keywords": "ADUs | Palo Alto | Total Units | base density | dependent project | independent project | maximum allowable residential density",
+  "n_keywords": "7",
+  "copy": "PDF",
+  "letter_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/ffc7224a3b8153106445e40864e45a96",
+  "hcd_letter": "Palo Alto Technical Assistance Letter 12/09/2026",
+  "housing_law": "Accessory Dwelling Unit Law, Density Bonus Law",
+  "source_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/ffc7224a3b8153106445e40864e45a96",
+  "fetched_from": "dashboard_link",
+  "pdf_bytes": 255364,
+  "text_chars": 14155,
+  "text_empty": false
+}

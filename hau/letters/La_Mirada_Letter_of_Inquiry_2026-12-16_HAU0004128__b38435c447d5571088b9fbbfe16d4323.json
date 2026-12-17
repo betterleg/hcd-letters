@@ -1,0 +1,21 @@
+{
+  "task": "CSTASK0028277",
+  "case_number": "HAU0004128",
+  "letter_date": "2026-12-16",
+  "jurisdiction": "La Mirada",
+  "letter_type": "Letter of Inquiry",
+  "housing_laws": "Housing Element Law",
+  "statutes": "65580-65589.11",
+  "n_statutes": "1",
+  "keywords": "La Mirada, LOI, letter of inquiry, housing element implementation",
+  "n_keywords": "1",
+  "copy": "PDF",
+  "letter_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/b38435c447d5571088b9fbbfe16d4323",
+  "hcd_letter": "La Mirada Letter of Inquiry 12/16/2026",
+  "housing_law": "Housing Element Law",
+  "source_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/b38435c447d5571088b9fbbfe16d4323",
+  "fetched_from": "dashboard_link",
+  "pdf_bytes": 207418,
+  "text_chars": 10404,
+  "text_empty": false
+}

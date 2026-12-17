@@ -1,0 +1,258 @@
+STATE OF CALIFORNIA – CALIFORNIA HOUSING AND HOMELESSNESS AGENCY                       GAVIN NEWSOM, Governor
+DEPARTMENT OF HOUSING AND COMMUNITY DEVELOPMENT
+DIVISION OF HOUSING POLICY DEVELOPMENT
+651 Bannon Street, Suite. 400
+Sacramento, CA 95811
+(916) 263-2911 / FAX (916) 263-7453
+www.hcd.ca.gov
+
+
+
+
+         December 9, 2026
+
+
+         Albert Yang, Assistant City Attorney
+         250 Hamilton Avenue
+         Palo Alto, CA 94305
+
+         Dear Albert Yang:
+
+         RE:         City of Palo Alto – State Density Bonus Law – Letter of Technical
+                     Assistance
+
+         The California Department of Housing and Community Development (HCD) received a
+         request for technical assistance regarding the application of the State Density Bonus
+         Law (SDBL)1 to a housing development proposal located at 4103 Old Trace Road
+         (Project). This letter provides technical assistance to the City regarding how to apply the
+         SDBL to the Project.
+
+         Specifically, this letter expands on previous technical assistance to the City2 that
+         explained that the Project would need to achieve the Maximum Allowable Residential
+         Density on the site to receive density bonus units. This letter further explains that
+         Accessory Dwelling Units (ADU) do not count towards the Maximum Allowable
+         Residential Density permitted on the site that must be reached in order to receive a
+         density bonus.
+
+         Background
+
+         HCD understands that the Project proposes 16 overall units across 13 lots. Using the
+         SDBL, The Project proposes the following approach:
+
+
+
+
+1 Gov. Code, § 65915.
+2 See HCD’s March 27, 2026, Letter of Technical Assistance to the City of Palo Alto:
+
+https://www.hcd.ca.gov/sites/default/files/docs/planning-and-community/HAU/palo-alto-ta-032726.pdf.
+      Albert Yang, Assistant City Attorney
+      Page 2
+
+
+
+
+       Maximum Allowable Residential                 8 units (7 dwelling units per acre on
+       Density 3                                     a 1.04-acre site)
+       “Total units”4 (units excluding               8 units, consisting of 5 primary units,
+       Density Bonus Units)                          2 ADUs, and 1 JADU
+       Affordable units                              1 primary unit and 1 ADU for low-
+                                                     income households; and
+                                                     1 ADU for moderate-income
+                                                     households.
+                                                     All deed restricted units are
+                                                     proposed to be located on the same
+                                                     lot.
+       Density bonus units                           8 primary units
+       Overall Number of Units (Total                16 units
+       Units + Density Bonus Units)
+
+      The City and applicant disagree on whether the Project achieves the “maximum allowable
+      residential density,” which is required to receive a density bonus, 5 because it counts
+      ADUs and JADUs toward the maximum density of the Project’s site. While the applicant
+      asserts that the Project is eligible for a density bonus and meets the Maximum Allowable
+      Residential Density with a combination of five primary units and three ADUs/JADUs, the
+      City’s position is that the “total units” must consist of at least eight primary units to meet
+      the Maximum Allowable Residential Density for the site.
+
+      Analysis
+
+      Question: Can ADUs and JADUs count towards the Maximum Allowable
+      Residential Density a project must meet in order to qualify for a density bonus?
+
+      The answer is “no.” A housing development achieves the Maximum Allowable Residential
+      Density by proposing the exact number of units specified in the applicable land use
+      policies (general plan land use element, zoning ordinance, or specific plan.) The purpose
+      of a density bonus is to provide for a greater density (i.e., more units) than what would
+      otherwise be allowed. The densities provided in the general plan land use element, zoning
+      ordinance, or specific plan do not include ADUs or JADUs, which are accessory uses that
+      do not count towards the allowable density on the lot on which they are proposed. 6 While
+      ADUs and JADUs may be included in the “total units”7 of a project utilizing the SDBL in
+      certain circumstances, the project must meet the Maximum Allowable Residential Density
+      without counting ADUs and JADUs prior to receiving a density bonus.
+
+
+3 Gov. Code, § 65915, subd. (o)(6).
+4 Gov. Code, § 65915, subd. (o)(9).
+5 Gov. Code, § 65915, subd. (f).
+6 Gov. Code, § 66319.
+7 Gov. Code, § 65915, subd. (o)(9)(A).
+      Albert Yang, Assistant City Attorney
+      Page 3
+
+
+
+      SDBL Terms and Prior Technical Assistance
+
+      Three terms that are defined in the SDBL are relevant for the purpose of this letter:
+
+          •   “Density Bonus” means “a density increase over the otherwise maximum
+              allowable gross residential density…” 8
+          •   “Maximum Allowable Residential Density” or “Base Density” means “the
+              greatest number of units allowed under the zoning ordinance, specific plan, or land
+              use element of the general plan…”9
+          •   “Total Units” means “the number of units that [e]xcludes a unit added by a density
+              bonus…” 10
+
+      Additionally, previous HCD letters have provided technical assistance relevant for the
+      purpose of this letter:
+
+          •   5-Unit Minimum and ADUs as part of the “Total Units”: A February 16, 2024,
+              letter of technical assistance to the City of Carlsbad clarified that ADUs can be
+              included in a project’s “total units” and could thus be used to qualify a project for
+              basic eligibility under the SDBL since the SDBL requires a minimum of five “total
+              units.” 11 This letter also clarified that ADUs cannot be considered within the
+              Maximum Allowable Residential Density (i.e., base density) of the site for the
+              purposes of the density bonus calculation.
+          •   Dependent vs. Independent Units: A February 16, 2023, letter to the City of El
+              Cajon weighed in on the question of whether to include existing units (that are to
+              remain) on a site being developed with an SDBL project as part of the “total units”
+              of an SDBL project. 12 This project introduced the concept of “dependent” as being
+              eligible to be included in the “total units” of a project, whereas “independent” units
+              are not.
+          •   When ADUs are Dependent vs. Independent Units: A November 15, 2024, letter
+              to the City of Antioch stated that, if any ADUs are deed restricted to qualify the
+              project for the SDBL, all ADUs must be counted toward to “total units” of the
+              project. 13 As explained in the Antioch letter, this is because the use of deed
+              restricted ADUs to qualify a project for the SDBL makes them a “dependent
+
+8 Gov. Code, § 65915, subd. (f).
+9 Gov. Code, § 65915, subd. (o)(6).
+10 Gov. Code, § 65915, subd. (o)(9)(A).
+11 The February 16, 2024, letter to the City of Carlsbad can be accessed here:
+
+https://www.hcd.ca.gov/sites/default/files/docs/planning-and-community/HAU/carlsbad-hau565-ta-
+02162024.pdf
+12 The February 16, 2023, letter to the City of El Cajon can be accessed here:
+
+https://www.hcd.ca.gov/sites/default/files/docs/planning-and-community/HAU/el-cajon-hau484-ta-
+02162024.pdf.
+13 The November 15, 2024, letter to the City of Antioch can be accessed here:
+
+https://www.hcd.ca.gov/sites/default/files/docs/planning-and-community/HAU/antioch-hau-1174-ta-
+111524.pdf.
+       Albert Yang, Assistant City Attorney
+       Page 4
+
+
+
+              project” since the overall development’s SDBL strategy is “dependent” on the
+              ADUs. More simply, all ADUs in a project must either be included in the SDBL
+              “total units” figure calculation or excluded from the calculation entirely in this
+              scenario. 14
+          •   Exhausting Base Density Before Receiving a Density Bonus: As was clarified
+              for the City in prior technical assistance letter, a housing development must build
+              the Maximum Allowable Residential Density (i.e. base density) to receive bonus
+              units. 15 The definition of a “density bonus” makes clear that those bonus units are
+              an “increase over the otherwise maximum allowable gross residential density.” The
+              statute does not say that an applicant is entitled to an “increase over the total units.”
+
+
+       Analysis of the Subject Project in this Letter
+
+       The project applicant posits that there is no legal distinction between a primary unit and
+       an ADU for the purposes demonstrating that the Project provides the number of units
+       necessary to achieve the Maximum Allowable Residential Density (and thus be eligible
+       to receive bonus units). 16 This is not correct. To obtain eligibility for a density bonus
+       pursuant to subdivision (f), the Project must achieve the “maximum allowable gross
+       residential density” on the site without counting ADUs and JADUs. As the previous Palo
+       Alto letter explained, the definition of “density bonus” under subdivision (f) and “total units”
+       under subdivision (o)(9)(A) are distinct. The statute does not say that an applicant is
+       entitled to an “increase over the total units”.
+
+       “Maximum Allowable Residential Density” or “base density” is defined to mean “the
+       greatest number of units allowed under the zoning ordinance, specific plan, or land use
+       element of the general plan, or, if a range of density is permitted, means the greatest
+       number of units allowed by the (planning documents) applicable to the project.” 17 ADUs
+       and JADUs do not count against density limits contained within the general plan land use
+       element or other planning documents. 18 Thus, the project must maximize density using
+       primary units – that are not density bonus units nor ADUs/JADUs – to obtain eligibility to
+       receive density bonus units and exceed the Maximum Allowable Residential Density
+       pursuant to Government Code Section 65915, subdivision (f).
+
+
+14 A point of clarification is necessary regarding the Antioch letter. While the main point of the
+
+letter, that ADUs can qualify projects for the SDBL if the ADUs are counted toward the project’s
+total unit” count, is correct, the math describing the specific project the letter addressed included
+an error. The letter appears to multiply the density bonus percentage by the total unit count. This
+calculation is incorrect — calculation of the number of density bonus units must always be done
+by multiplying the density bonus percentage by the Maximum Allowable Residential Density.
+15 See HCD’s March 27, 2026, Letter of Technical Assistance to the City of Palo Alto:
+
+https://www.hcd.ca.gov/sites/default/files/docs/planning-and-community/HAU/palo-alto-ta-032726.pdf.
+16 Gov. Code, § 65915, subd. (f).
+17 Gov. Code, § 65915, subd. (o)(6).
+18 Gov. Code, § 66319.
+      Albert Yang, Assistant City Attorney
+      Page 5
+
+
+
+      Using Deed Restricted Rental ADUs to Qualify for the Benefits of the SDBL
+
+      The Project applicant stated to the City in writing that “It is anticipated that all units will
+      initially be offered for rent but may be sold in the future.” Should the developed lots
+      containing deed restricted ADUs be sold to individual homebuyers in the future, significant
+      concerns arise. 19 Future homeowners may not be able to effectively ensure compliance
+      with deed restrictions or verify the incomes of prospective tenants. The homeowners may
+      also be incentivized to leave units vacant or use them for other purposes instead of renting
+      them to eligible tenants, due to the real or perceived challenges of managing deed
+      restricted affordable housing. Such an approach may also expose future individual
+      homebuyers to enforceable liabilities they may not fully understand at the time of
+      purchase. For these practical reasons, HCD strongly advises against the use of deed
+      restricted, affordable rental ADUs in for-sale housing developments as a method to qualify
+      for the benefits of the Housing Accountability Act (HAA), SDBL, and other state housing
+      laws.
+
+      Conclusion
+
+      The Project as currently proposed does not qualify to receive bonus units. The Project
+      attempts to meet the Maximum Allowable Residential Density of eight units by proposing
+      five primary units, two ADUs, and one JADU. If the project wishes to receive bonus units,
+      the Project would need to achieve the Maximum Allowable Residential Density on the site
+      by providing eight primary units and then request density bonus units. Additionally, the
+      City should be advised HCD strongly advises against the use of deed restricted rental
+      ADUs and JADUs to obtain the benefits of the SDBL in for-sale housing development for
+      reasons stated above.
+
+      HCD remains committed to supporting the City in facilitating housing at all income levels
+      and hopes the City finds this clarification helpful. If you have questions or need additional
+      information, please contact Brandon Yung at brandon.yung@hcd.ca.gov.
+
+      Sincerely,
+
+
+
+
+      Brian Heaton
+      Unit Chief, Housing Accountability Unit
+
+
+
+19 See HCD’s February 6, 2026, technical assistance letter to the City of Wildomar: “The use of deed-
+
+restricted ADUs to qualify for the SDBL in a project where primary units are for sale and deed-
+restricted ADUs are for rent is generally inadvisable.” The letter is available here:
+https://www.hcd.ca.gov/sites/default/files/docs/planning-and-community/HAU/wildomar-ta-
+020626.pdf.
