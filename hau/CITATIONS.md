@@ -1,21 +1,21 @@
 # Statute citations in the letters (HAU)
 
-Parsed from the letter text by `scripts/parse_citations.py`: 21,422 letter–citation rows from 1,411 letters with text. Data: [`citations.csv`](citations.csv). Counts are letters citing each, not mentions.
+Parsed from the letter text by `scripts/parse_citations.py`: 21,434 letter–citation rows from 1,413 letters with text. Data: [`citations.csv`](citations.csv). Counts are letters citing each, not mentions.
 
 Format: `65915(o)(8)` for the Government Code; other codes are prefixed, e.g. `HSC 17021.5`.
 
 ## Check against HCD's Statutory Reference tags
 
-HCD gave the 1,361 tagged letters with text 5,356 section tags. For each tag:
+HCD gave the 1,363 tagged letters with text 5,358 section tags. For each tag:
 
 | Result | Tags | Share |
 |---|---|---|
-| Found by the parser | 2,556 | 48% |
+| Found by the parser | 2,558 | 48% |
 | Covered by a range the letter cites (e.g. §§ 66310–66342) | 1,166 | 22% |
 | **Number appears in the text but the parser missed it** | 37 | 1% |
 | Not in the letter text at all (HCD tags the topic, not only what the letter cites) | 1,597 | 30% |
 
-The parser also found 7,377 cited sections HCD didn't tag.
+The parser also found 7,381 cited sections HCD didn't tag.
 
 ### Parser misses to fix
 
@@ -34,8 +34,8 @@ Tags whose number is in the text but wasn't read as a citation, most frequent fi
 | `66322` | 1 | CSTASK0025477: …ing guidance on the combination of units allowable under Government Code sections 66311.7 (formerly 66322) and 66323. Since the issuance of that letter, the Cit… |
 | `50675.2` | 1 | CSTASK0020516: …cifically Government Code section 65650, subdivision (b), references Health and Safety Code section 50675.2 in defining supportive housing. Specifically, Health… |
 | `66316` | 1 | CSTASK0024796: …ssory Dwelling Unit Approvals 66314 65852.2(a)(1)(A), (D)(i)-(xii), (a)(4)-(5) 66315 65852.2 (a)(8) 66316 65852.2 (a)(6) 66317 65852.2 (a)(3), (a)(7) 66318 6585… |
-| `798` | 1 | CSTASK0018075: …eholds within the local jurisdiction.” 10 In addition, the legislative body “may 4 Civil Code, § 798 et seq. and Gov. Code §§ 65863.7, 65863.8. 5 Gov. Code,… |
 | `798.56` | 1 | CSTASK0018075: …Code, § 798 et seq. and Gov. Code §§ 65863.7, 65863.8. 5 Gov. Code, § 66300 et seq. 6 Civil Code, § 798.56, subds. (g), (h). 7 Gov. Code, § 65863.8. 8 Gov. Code… |
+| `798` | 1 | CSTASK0018075: …eholds within the local jurisdiction.” 10 In addition, the legislative body “may 4 Civil Code, § 798 et seq. and Gov. Code §§ 65863.7, 65863.8. 5 Gov. Code,… |
 | `66330` | 1 | CSTASK0024293: …852.2 (f) 66325 65852.2 (g) 66326 65852.2 (h) 66327 65852.2 (i) 66328 65852.2 (k) 66329 65852.2 (l) 66330 65852.2 (m) 66331 65852.2 (n) 66332 65852.23. Article… |
 | `21155` | 1 | CSTASK0018323: …assistance provided in the previous letter. As you are aware, Public Resources Code (PRC) section 21155, subdivision (b) – which serves as the basis for the d… |
 | `50079.5` | 1 | CSTASK0010701: …its for moderate-income, lower income, very low income, or ELI households, as specified in Sections 50079.5, 50093, 50105, and 50106 of the Health and Safety Co… |
@@ -56,8 +56,8 @@ Tags whose number is in the text but wasn't read as a citation, most frequent fi
 | `66326` | 310 |
 | `66333` | 304 |
 | `66317` | 300 |
-| `66315` | 283 |
 | `66313` | 283 |
+| `66315` | 283 |
 | `65588` | 264 |
 | `66332` | 238 |
 | `66316` | 228 |
@@ -77,8 +77,8 @@ Tags whose number is in the text but wasn't read as a citation, most frequent fi
 | `66335` | 136 |
 | `66324` | 134 |
 | `66331` | 125 |
-| `17980.12` | 124 |
 | `CIV 4751` | 124 |
+| `17980.12` | 124 |
 | `66320` | 123 |
 | `65852.26` | 121 |
 | `CIV 4740` | 120 |
@@ -117,18 +117,18 @@ Tags whose number is in the text but wasn't read as a citation, most frequent fi
 | `66317(d)` | 147 |
 | `66326(a)` | 146 |
 | `66333(g)` | 144 |
-| `66329(a)` | 142 |
 | `66314(a)` | 142 |
-| `CIV 714.3(b)` | 141 |
+| `66329(a)` | 142 |
 | `66326(d)` | 141 |
+| `CIV 714.3(b)` | 141 |
 | `66311.5(a)` | 141 |
 | `66324(c)` | 126 |
 | `65585(b)` | 125 |
 | `66313(b)` | 124 |
 | `66313(m)` | 122 |
 | `66335(2)` | 120 |
-| `CIV 4740(a)` | 120 |
 | `CIV 4741(a)` | 120 |
+| `CIV 4740(a)` | 120 |
 | `65852.2(e)` | 93 |
 
 ## Most-cited full citations
@@ -145,8 +145,8 @@ Tags whose number is in the text but wasn't read as a citation, most frequent fi
 | `66314(b)(1)` | 176 |
 | `66323(a)(1)` | 176 |
 | `66326(c)(1)` | 156 |
-| `66326(b)(2)(A)` | 152 |
 | `65589.5(d)(5)` | 152 |
+| `66326(b)(2)(A)` | 152 |
 | `66326(b)(2)(B)` | 151 |
 | `66317(a)(2)(A)` | 148 |
 | `66317(d)(1)` | 143 |
@@ -165,13 +165,13 @@ Tags whose number is in the text but wasn't read as a citation, most frequent fi
 | `65852.2(h)(2)(B)` | 62 |
 | `65852.2(h)(3)(A)` | 62 |
 | `65585(i)(1)(B)` | 58 |
-| `66321(b)(4)` | 52 |
 | `65589.5(f)(6)` | 52 |
+| `66321(b)(4)` | 52 |
 | `65585(i)(1)(C)` | 51 |
 | `66323(a)(4)` | 50 |
-| `65852.2(e)(1)` | 45 |
 | `65852.2(c)(2)(C)` | 45 |
-| `66323(a)(3)` | 45 |
+| `65852.2(e)(1)` | 45 |
 | `65588(e)(4)(C)` | 45 |
+| `66323(a)(3)` | 45 |
 | `66314(d)(12)` | 44 |
 | `66323(a)(2)` | 40 |

@@ -1,0 +1,21 @@
+{
+  "task": "CSTASK0028294",
+  "case_number": "HAU0003562",
+  "letter_date": "2026-12-17",
+  "jurisdiction": "Paramount",
+  "letter_type": "SB 79 Ordinance/Alternative Plan Findings Letter",
+  "housing_laws": "Transit Oriented Development Zones (SB 79 of 2025)",
+  "statutes": "65912.157",
+  "n_statutes": "1",
+  "keywords": "zoned for",
+  "n_keywords": "1",
+  "copy": "PDF",
+  "letter_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/492a6b903bdd1b106445e40864e45a98",
+  "hcd_letter": "Paramount SB 79 Ordinance/Alternative Plan Findings Letter 12/17/2026",
+  "housing_law": "Transit Oriented Development Zones (SB 79 of 2025)",
+  "source_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/492a6b903bdd1b106445e40864e45a98",
+  "fetched_from": "dashboard_link",
+  "pdf_bytes": 225301,
+  "text_chars": 8912,
+  "text_empty": false
+}

@@ -33,6 +33,7 @@ major transit stop,Major transit stop,auto,7
 Ordinance,Ordinance,auto,7
 ordinance review,Ordinance review,auto,7
 SB 9,SB 9,auto,7
+VHFHSZ,VHFHSZ,auto,7
 Concession,Concession,auto,6
 group homes,Group homes,auto,6
 housing accountability act,Housing Accountability Act,auto,6
@@ -41,7 +42,6 @@ SB 35,SB 35,auto,6
 SDBL,Density bonus,auto,6
 Size,Size,auto,6
 urban lot split,Urban lot split,auto,6
-VHFHSZ,VHFHSZ,auto,6
 AFFH,Affirmatively furthering fair housing,auto,5
 ballot measure,Ballot measure,auto,5
 CEQA,CEQA,auto,5
@@ -72,6 +72,7 @@ substantial compliance,Substantial compliance,auto,4
 Substantially Compliant,Substantially Compliant,auto,4
 Surplus Land Act,Surplus Land Act,auto,4
 utilities,Utilities,auto,4
+zoned for,Zoned for,auto,4
 AB 2162,AB 2162,auto,3
 ADU Ordinance Repeal Request.,ADU ordinance repeal request,auto,3
 AFFH Analysis,AFFH Analysis,auto,3
@@ -122,7 +123,6 @@ Unlicensed Group Homes,Unlicensed Group Homes,auto,3
 unlimited density,Unlimited density,auto,3
 voter initiative,Voter initiative,auto,3
 waivers,Waiver,auto,3
-zoned for,Zoned for,auto,3
 30-year deed restriction,30-year deed restriction,auto,2
 731 Harrison Ave Housing Project,731 Harrison Ave Housing Project,auto,2
 800 square feet,800 square feet,auto,2
@@ -653,6 +653,7 @@ Los Angeles,Los Angeles,auto,1
 LOS Standard,LOS Standard,auto,1
 Lot Size,Lot Size,auto,1
 lot splits,Lot split,auto,1
+low resource areas,Low resource area,auto,1
 low-barrier navigation center,Low-barrier navigation center,auto,1
 Low-Income Housing Tax Credit Programs,Low-Income Housing Tax Credit Programs,auto,1
 lower income households,Lower income households,auto,1
@@ -982,6 +983,7 @@ Subjective Standards,Subjective Standards,auto,1
 Subjective terms,Subjective terms,auto,1
 Submittal Checklist,Submittal Checklist,auto,1
 Subsequent permit,Subsequent permit,auto,1
+substantial evidence,Substantial evidence,auto,1
 substantial evidence standard vs. preponderance of evidence standard,Substantial evidence standard vs. preponderance of evidence standard,auto,1
 substitutions,Substitutions,auto,1
 "sufficient additional, adequate, and available sites",Sufficient additional | Adequate | And available sites,auto,1
@@ -1037,6 +1039,7 @@ Vista rezone LOI,Vista rezone LOI,auto,1
 waiver and concessions,Waiver and concessions,auto,1
 waivers for non-residential components,Waivers for non-residential components,auto,1
 walking distance,Walking distance,auto,1
+walking path exemption,Walking path exemption,auto,1
 Walnut Creek Rezone LOI,Walnut Creek Rezone LOI,auto,1
 warehouse,Warehouse,auto,1
 Wasco Rezone LOI,Wasco Rezone LOI,auto,1

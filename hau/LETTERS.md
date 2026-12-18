@@ -1,6 +1,6 @@
 # HCD Technical Assistance and Enforcement Letters
 
-1,420 letters from HCD's Housing Accountability Unit, from the [Technical Assistance and Enforcement Letters Dashboard](https://www.hcd.ca.gov/hau/enforcement-letters). 1,411 have their full text in [`letters/`](letters/). Updated automatically; see [CHANGES.md](CHANGES.md) for what changed in the latest run.
+1,422 letters from HCD's Housing Accountability Unit, from the [Technical Assistance and Enforcement Letters Dashboard](https://www.hcd.ca.gov/hau/enforcement-letters). 1,413 have their full text in [`letters/`](letters/). Updated automatically; see [CHANGES.md](CHANGES.md) for what changed in the latest run.
 
 Search the text with GitHub's search box ("In this repository"), e.g. `65915 path:hau/letters`.
 
@@ -8,7 +8,7 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 
 | Year | Letters |
 |---|---|
-| [2026](index/2026.md) | 313 |
+| [2026](index/2026.md) | 315 |
 | [2025](index/2025.md) | 460 |
 | [2024](index/2024.md) | 278 |
 | [2023](index/2023.md) | 185 |
@@ -30,7 +30,7 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 | Housing Element Findings of Noncompliance/ Corrective Action | 46 |
 | Notice of Potential Violation | 28 |
 | Successful Completion of Corrective Action | 25 |
-| SB 79 Ordinance/Alternative Plan Findings Letter | 21 |
+| SB 79 Ordinance/Alternative Plan Findings Letter | 23 |
 | Letter of Support | 19 |
 | Decertification of Housing Element Compliance | 12 |
 | Recertification of Housing Element Compliance | 12 |
@@ -48,7 +48,7 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 | Housing Crisis Act of 2019 | 53 |
 | Duplexes and Urban Lot Splits (SB 9 of 2021) | 40 |
 | Affirmatively Further Fair Housing | 29 |
-| Transit Oriented Development Zones (SB 79 of 2025) | 26 |
+| Transit Oriented Development Zones (SB 79 of 2025) | 28 |
 | Portions of the Permit Streamlining Act | 23 |
 | Anti-Discrimination in Land Use Law | 13 |
 | Streamlined Ministerial Approval Process (SB 35 of 2017) | 12 |
