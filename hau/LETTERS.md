@@ -1,6 +1,6 @@
 # HCD Technical Assistance and Enforcement Letters
 
-1,422 letters from HCD's Housing Accountability Unit, from the [Technical Assistance and Enforcement Letters Dashboard](https://www.hcd.ca.gov/hau/enforcement-letters). 1,413 have their full text in [`letters/`](letters/). Updated automatically; see [CHANGES.md](CHANGES.md) for what changed in the latest run.
+1,423 letters from HCD's Housing Accountability Unit, from the [Technical Assistance and Enforcement Letters Dashboard](https://www.hcd.ca.gov/hau/enforcement-letters). 1,413 have their full text in [`letters/`](letters/). Updated automatically; see [CHANGES.md](CHANGES.md) for what changed in the latest run.
 
 Search the text with GitHub's search box ("In this repository"), e.g. `65915 path:hau/letters`.
 
@@ -8,7 +8,7 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 
 | Year | Letters |
 |---|---|
-| [2026](index/2026.md) | 315 |
+| [2026](index/2026.md) | 316 |
 | [2025](index/2025.md) | 460 |
 | [2024](index/2024.md) | 278 |
 | [2023](index/2023.md) | 185 |
@@ -23,7 +23,7 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 | Letter type | Letters |
 |---|---|
 | Letter of Inquiry | 372 |
-| Technical Assistance Letter | 341 |
+| Technical Assistance Letter | 342 |
 | Ordinance Findings Letter | 239 |
 | Technical Assistance Letter - Repeal Request | 211 |
 | Notice of Violation | 79 |
@@ -52,9 +52,9 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 | Portions of the Permit Streamlining Act | 23 |
 | Anti-Discrimination in Land Use Law | 13 |
 | Streamlined Ministerial Approval Process (SB 35 of 2017) | 12 |
+| Starter Home Revitalization Act (SB 684 of 2023) | 11 |
 | Affordable Housing and High Road Jobs Act (AB 2011 of 2022) | 11 |
 | By-Right Supportive Housing Provisions | 11 |
-| Starter Home Revitalization Act (SB 684 of 2023) | 10 |
 | Other | 6 |
 | Minimum Parking Requirements (AB 2097 of 2022) | 5 |
 | No Net Loss | 4 |
