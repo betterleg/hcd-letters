@@ -206,7 +206,7 @@ Los Angeles,WEST HOLLYWOOD,6th Cycle,Adopted,In,2023-02-27,2023-04-28,In
 Los Angeles,WESTLAKE VILLAGE,6th Cycle,Adopted,In,2021-12-14,2022-02-10,In
 Los Angeles,WHITTIER,6th Cycle,Adopted,In,2022-08-16,2022-10-12,In
 Madera,CHOWCHILLA,6th Cycle,Adopted,In,2024-09-11,2024-10-04,In
-Madera,MADERA,6th Cycle,Adopted,Out,2026-02-06,2026-04-07,Out
+Madera,MADERA,6th Cycle,Adopted,In Review,2026-12-10,,Out
 Madera,MADERA COUNTY,6th Cycle,Adopted,In,2025-10-20,2025-12-16,In
 Marin,BELVEDERE,6th Cycle,Adopted,In,2026-02-10,2026-02-26,In
 Marin,CORTE MADERA,6th Cycle,Adopted,In,2023-06-21,2023-08-15,In
@@ -226,7 +226,7 @@ Mendocino,MENDOCINO COUNTY,6th Cycle,Adopted,In,2020-10-01,2020-12-03,In
 Mendocino,POINT ARENA,6th Cycle,Adopted,In,2019-10-22,2019-11-21,In
 Mendocino,UKIAH,6th Cycle,Adopted,In,2019-10-28,2019-12-05,In
 Mendocino,WILLITS,6th Cycle,Adopted,In,2019-12-17,2020-01-09,In
-Merced,ATWATER,6th Cycle,Adopted,In Review,2026-12-07,,In
+Merced,ATWATER,6th Cycle,Adopted,In,2026-09-28,2026-11-23,In
 Merced,DOS PALOS,6th Cycle,Adopted,In,2026-09-22,2026-10-20,In
 Merced,GUSTINE,6th Cycle,Adopted,In,2025-10-23,2025-12-18,In
 Merced,LIVINGSTON,6th Cycle,Adopted,In,2026-09-10,2026-10-21,In
@@ -259,7 +259,7 @@ Napa,YOUNTVILLE,6th Cycle,Adopted,In,2024-06-12,2024-08-07,In
 Nevada,GRASS VALLEY,6th Cycle,Adopted,In,2019-08-16,2019-10-02,In
 Nevada,NEVADA CITY,6th Cycle,Adopted,In,2019-11-19,2019-12-05,In
 Nevada,NEVADA COUNTY,7th Cycle,Initial Draft,In Review,2026-11-18,,Out
-Nevada,TRUCKEE,7th Cycle,Initial Draft,Out,2026-07-09,2026-10-07,In
+Nevada,TRUCKEE,7th Cycle,Subsequent Draft,In Review,2026-12-10,,In
 Orange,ALISO VIEJO,6th Cycle,Adopted,In,2024-06-24,2024-06-24,In
 Orange,ANAHEIM,6th Cycle,Adopted,In,2025-09-25,2025-10-14,In
 Orange,BREA,6th Cycle,Adopted,In,2022-08-17,2022-09-08,In
@@ -455,7 +455,7 @@ Santa Clara,SUNNYVALE,6th Cycle,Adopted,In,2024-02-29,2024-03-06,In
 Santa Cruz,CAPITOLA,6th Cycle,Adopted,In,2024-08-27,2024-08-30,In
 Santa Cruz,SANTA CRUZ,6th Cycle,Adopted,In,2023-12-15,2023-12-20,In
 Santa Cruz,SANTA CRUZ COUNTY,6th Cycle,Adopted,In,2024-02-23,2024-04-12,In
-Santa Cruz,SCOTTS VALLEY,6th Cycle,Adopted,In,2024-02-02,2024-04-02,In
+Santa Cruz,SCOTTS VALLEY,6th Cycle,Subsequent Draft,In Review,2026-11-19,,In
 Santa Cruz,WATSONVILLE,6th Cycle,Adopted,In,2024-10-16,2024-10-28,In
 Shasta,ANDERSON,6th Cycle,Adopted,In,2020-07-24,2020-08-04,In
 Shasta,REDDING,6th Cycle,Adopted,In,2020-06-16,2020-06-19,In
