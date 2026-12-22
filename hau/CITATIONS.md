@@ -1,21 +1,21 @@
 # Statute citations in the letters (HAU)
 
-Parsed from the letter text by `scripts/parse_citations.py`: 21,434 letter–citation rows from 1,413 letters with text. Data: [`citations.csv`](citations.csv). Counts are letters citing each, not mentions.
+Parsed from the letter text by `scripts/parse_citations.py`: 21,425 letter–citation rows from 1,412 letters with text. Data: [`citations.csv`](citations.csv). Counts are letters citing each, not mentions.
 
 Format: `65915(o)(8)` for the Government Code; other codes are prefixed, e.g. `HSC 17021.5`.
 
 ## Check against HCD's Statutory Reference tags
 
-HCD gave the 1,363 tagged letters with text 5,358 section tags. For each tag:
+HCD gave the 1,362 tagged letters with text 5,357 section tags. For each tag:
 
 | Result | Tags | Share |
 |---|---|---|
-| Found by the parser | 2,558 | 48% |
+| Found by the parser | 2,557 | 48% |
 | Covered by a range the letter cites (e.g. §§ 66310–66342) | 1,166 | 22% |
 | **Number appears in the text but the parser missed it** | 37 | 1% |
 | Not in the letter text at all (HCD tags the topic, not only what the letter cites) | 1,597 | 30% |
 
-The parser also found 7,381 cited sections HCD didn't tag.
+The parser also found 7,376 cited sections HCD didn't tag.
 
 ### Parser misses to fix
 
@@ -45,20 +45,20 @@ Tags whose number is in the text but wasn't read as a citation, most frequent fi
 
 | Citation | Letters |
 |---|---|
-| `65585` | 725 |
-| `65589.5` | 556 |
-| `65580` | 483 |
+| `65585` | 724 |
+| `65589.5` | 555 |
+| `65580` | 482 |
 | `66323` | 360 |
 | `66314` | 356 |
-| `65583` | 328 |
-| `65583.2` | 320 |
+| `65583` | 327 |
 | `66321` | 319 |
+| `65583.2` | 319 |
 | `66326` | 310 |
 | `66333` | 304 |
 | `66317` | 300 |
 | `66313` | 283 |
 | `66315` | 283 |
-| `65588` | 264 |
+| `65588` | 263 |
 | `66332` | 238 |
 | `66316` | 228 |
 | `65852.2` | 208 |
@@ -69,20 +69,20 @@ Tags whose number is in the text but wasn't read as a citation, most frequent fi
 | `66310` | 161 |
 | `66341` | 160 |
 | `66311.5` | 154 |
-| `66328` | 146 |
 | `66329` | 146 |
+| `66328` | 146 |
 | `CIV 714.3` | 143 |
 | `66333.5` | 141 |
 | `17556` | 141 |
 | `66335` | 136 |
 | `66324` | 134 |
 | `66331` | 125 |
-| `17980.12` | 124 |
 | `CIV 4751` | 124 |
+| `17980.12` | 124 |
 | `66320` | 123 |
 | `65852.26` | 121 |
-| `CIV 4741` | 120 |
 | `CIV 4740` | 120 |
+| `CIV 4741` | 120 |
 | `66322` | 82 |
 | `65583.4` | 68 |
 
@@ -90,19 +90,19 @@ Tags whose number is in the text but wasn't read as a citation, most frequent fi
 
 | Citation | Letters |
 |---|---|
-| `65585(j)` | 663 |
-| `65589.5(d)` | 479 |
-| `65585(l)` | 416 |
-| `65585(i)` | 406 |
+| `65585(j)` | 662 |
+| `65589.5(d)` | 478 |
+| `65585(l)` | 415 |
+| `65585(i)` | 405 |
 | `66323(a)` | 335 |
 | `66321(b)` | 317 |
 | `66314(d)` | 302 |
-| `65583.2(c)` | 271 |
-| `65588(e)` | 255 |
+| `65583.2(c)` | 270 |
+| `65588(e)` | 254 |
 | `66317(a)` | 253 |
 | `65589.5(h)` | 253 |
 | `66323(b)` | 247 |
-| `65583(c)` | 223 |
+| `65583(c)` | 222 |
 | `66332(a)` | 210 |
 | `66313(e)` | 200 |
 | `66314(b)` | 194 |
@@ -110,17 +110,17 @@ Tags whose number is in the text but wasn't read as a citation, most frequent fi
 | `66317(c)` | 178 |
 | `66334(a)` | 172 |
 | `66326(b)` | 167 |
-| `66326(c)` | 161 |
 | `66333(d)` | 161 |
+| `66326(c)` | 161 |
 | `66313(d)` | 159 |
 | `66323(d)` | 156 |
 | `66317(d)` | 147 |
 | `66326(a)` | 146 |
 | `66333(g)` | 144 |
-| `66329(a)` | 142 |
 | `66314(a)` | 142 |
-| `CIV 714.3(b)` | 141 |
+| `66329(a)` | 142 |
 | `66326(d)` | 141 |
+| `CIV 714.3(b)` | 141 |
 | `66311.5(a)` | 141 |
 | `66324(c)` | 126 |
 | `65585(b)` | 125 |
@@ -135,19 +135,19 @@ Tags whose number is in the text but wasn't read as a citation, most frequent fi
 
 | Citation | Letters |
 |---|---|
-| `65585(l)(1)` | 405 |
+| `65585(l)(1)` | 404 |
 | `66323(a)(4)(A)(ii)` | 215 |
 | `66314(d)(11)` | 212 |
 | `66321(b)(3)` | 209 |
 | `66323(a)(3)(A)` | 204 |
 | `65589.5(d)(6)` | 183 |
 | `65589.5(h)(3)` | 179 |
-| `66323(a)(1)` | 176 |
 | `66314(b)(1)` | 176 |
+| `66323(a)(1)` | 176 |
 | `66326(c)(1)` | 156 |
 | `66326(b)(2)(A)` | 152 |
-| `65589.5(d)(5)` | 152 |
 | `66326(b)(2)(B)` | 151 |
+| `65589.5(d)(5)` | 151 |
 | `66317(a)(2)(A)` | 148 |
 | `66317(a)(2)(B)` | 143 |
 | `66317(d)(1)` | 143 |
@@ -162,16 +162,16 @@ Tags whose number is in the text but wasn't read as a citation, most frequent fi
 | `65588(e)(4)(C)(iii)` | 81 |
 | `65585(i)(1)` | 78 |
 | `65588(e)(3)` | 73 |
-| `65852.2(h)(2)(B)` | 62 |
 | `65852.2(h)(3)(A)` | 62 |
+| `65852.2(h)(2)(B)` | 62 |
 | `65585(i)(1)(B)` | 58 |
 | `66321(b)(4)` | 52 |
 | `65589.5(f)(6)` | 52 |
 | `65585(i)(1)(C)` | 51 |
 | `66323(a)(4)` | 50 |
 | `66323(a)(3)` | 45 |
-| `65588(e)(4)(C)` | 45 |
-| `65852.2(e)(1)` | 45 |
 | `65852.2(c)(2)(C)` | 45 |
+| `65852.2(e)(1)` | 45 |
+| `65588(e)(4)(C)` | 44 |
 | `66314(d)(12)` | 44 |
 | `66323(a)(2)` | 40 |

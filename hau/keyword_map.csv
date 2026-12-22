@@ -1,6 +1,6 @@
 raw,clean,rule,letters
 ADU Ordinance,ADU ordinance,auto,119
-housing element,Housing element,auto,119
+housing element,Housing element,auto,118
 housing element law,Housing element,auto,75
 Repeal Request,Repeal Request,auto,40
 LOI,Letter of inquiry,auto,35
@@ -849,6 +849,7 @@ Reverse Corner lots,Reverse Corner lots,auto,1
 Review,Review,auto,1
 review processes,Review processes,auto,1
 revocable family trusts,Revocable family trusts,auto,1
+"rezone, specific plan",Rezone | Specific plan,auto,1
 rezoned housing element site,Rezoned housing element site,auto,1
 rezoned housing element sites,Rezoned housing element site,auto,1
 Rezoned sites,Rezoned sites,auto,1
@@ -993,6 +994,7 @@ supportive housing in housing element law,Supportive housing in housing element 
 tax credits,Tax credits,auto,1
 Tax Equity and Fiscal Responsibility Act,Tax Equity and Fiscal Responsibility Act,auto,1
 Temple City Rezone LOI,Temple City Rezone LOI,auto,1
+"Temple City, LOI, letter of inquiry, housing element implementation",Temple City | Letter of inquiry | Housing element implementation,auto,1
 temporarily exclude,Temporarily exclude,auto,1
 term of affordability,Term of affordability,auto,1
 Termination of Exclusive Negotiation Agreement (ENA),Termination of Exclusive Negotiation Agreement (ENA),auto,1

@@ -1,6 +1,6 @@
 # HCD Technical Assistance and Enforcement Letters
 
-1,423 letters from HCD's Housing Accountability Unit, from the [Technical Assistance and Enforcement Letters Dashboard](https://www.hcd.ca.gov/hau/enforcement-letters). 1,413 have their full text in [`letters/`](letters/). Updated automatically; see [CHANGES.md](CHANGES.md) for what changed in the latest run.
+1,424 letters from HCD's Housing Accountability Unit, from the [Technical Assistance and Enforcement Letters Dashboard](https://www.hcd.ca.gov/hau/enforcement-letters). 1,412 have their full text in [`letters/`](letters/). Updated automatically; see [CHANGES.md](CHANGES.md) for what changed in the latest run.
 
 Search the text with GitHub's search box ("In this repository"), e.g. `65915 path:hau/letters`.
 
@@ -8,10 +8,10 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 
 | Year | Letters |
 |---|---|
-| [2026](index/2026.md) | 316 |
+| [2026](index/2026.md) | 318 |
 | [2025](index/2025.md) | 460 |
 | [2024](index/2024.md) | 278 |
-| [2023](index/2023.md) | 185 |
+| [2023](index/2023.md) | 184 |
 | [2022](index/2022.md) | 103 |
 | [2021](index/2021.md) | 51 |
 | [2020](index/2020.md) | 20 |
@@ -22,7 +22,7 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 
 | Letter type | Letters |
 |---|---|
-| Letter of Inquiry | 372 |
+| Letter of Inquiry | 373 |
 | Technical Assistance Letter | 342 |
 | Ordinance Findings Letter | 239 |
 | Technical Assistance Letter - Repeal Request | 211 |
@@ -41,7 +41,7 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 
 | Housing law | Letters |
 |---|---|
-| Housing Element Law | 629 |
+| Housing Element Law | 630 |
 | Accessory Dwelling Unit Law | 494 |
 | Density Bonus Law | 104 |
 | Housing Accountability Act | 100 |
@@ -87,7 +87,7 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 | 66311.7 | 96 |
 | 66313.5 | 96 |
 | 66327 | 56 |
-| 65580-65589.11 | 44 |
+| 65580-65589.11 | 45 |
 | 66326 | 33 |
 | 65583.2 | 30 |
 | 8899.50 | 26 |
