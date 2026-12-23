@@ -1,6 +1,6 @@
 # Standard language in HCD's HAU letters
 
-From 1,358 letters with text and 20,341 paragraphs of 20+ words, by `scripts/letter_patterns.py`. Names, dates and numbers are replaced with <JUR>, <DATE> and <N> so letters to different places compare as equal. A *group* is paragraphs that share at least half their 5-word phrases; a *variant* is a tighter group (85%) inside it. Groups in fewer than 25 letters are left out. Data: [`patterns.csv`](patterns.csv).
+From 1,359 letters with text and 20,360 paragraphs of 20+ words, by `scripts/letter_patterns.py`. Names, dates and numbers are replaced with <JUR>, <DATE> and <N> so letters to different places compare as equal. A *group* is paragraphs that share at least half their 5-word phrases; a *variant* is a tighter group (85%) inside it. Groups in fewer than 25 letters are left out. Data: [`patterns.csv`](patterns.csv).
 
 ## Recurring headings
 
@@ -10,7 +10,7 @@ From 1,358 letters with text and 20,341 paragraphs of 20+ words, by `scripts/let
 
 ## Recurring paragraphs
 
-### Group 1: 376 letters (28%), 2022–2026
+### Group 1: 378 letters (28%), 2022–2026
 
 > Housing elements are essential to developing a blueprint for growth and are a vital tool to address California’s prolonged housing crisis. Accordingly, state law has established clear disincentives for local jurisdictions that fail to comply with Housing Element Law. To ensure the <JTYPE> continues to meet the 6th cycle update requirements for a substantially compliant housing element, the <JTYPE> must submit any adopted ordinances, resolutions or documentation that demonstrates that housing element program commitments have been met to HCD for review. <N>
 
@@ -96,7 +96,7 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > If an existing ADU ordinance fails to meet the requirements of State ADU Law, the ordinance is “null and void” and the local jurisdiction must apply the standards set forth in State ADU Law until it adopts an ordinance that complies with state law (Gov. Code, § 66316). HCD recommends that a local jurisdiction with a noncompliant ADU ordinance repeal the ordinance to provide clarity for ADU applicants who may otherwise rely on the outdated ordinance.
 
-### Group 9: 187 letters (14%), 2021–2026
+### Group 9: 188 letters (14%), 2021–2026
 
 > Consequences apply if the <JTYPE> does not have a housing element in substantial compliance with Housing Element Law. First, noncompliance results in ineligibility or delay in receiving state funds that require a compliant housing element as a prerequisite, including, but not limited to, the following:
 
@@ -105,20 +105,20 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 | 1 | 47 | 2022–2025 |
 | 2 | 38 | 2023–2023 |
 | 3 | 24 | 2024–2025 |
-| 4 | 20 | 2025–2026 |
+| 4 | 21 | 2025–2026 |
 
 How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > Various consequences may apply if … Housing Element Law. First, noncompliance ~~will~~ result in ineligibility or delay … not limited to, the following:
 
-### Group 10: 181 letters (13%), 2021–2026
+### Group 10: 182 letters (13%), 2021–2026
 
 > • Permanent Local Housing Allocation Program • Local Housing Trust Fund Program • Infill Infrastructure Grant Program • Senate Bill <N> Caltrans Sustainable Communities Grants • Affordable Housing and Sustainable Communities Program
 
 | Variant | Letters | Years |
 |---|---|---|
 | 1 | 119 | 2021–2025 |
-| 2 | 59 | 2024–2026 |
+| 2 | 60 | 2024–2026 |
 
 How variant 2 differs from variant 1 (~~removed~~, **added**):
 
@@ -167,7 +167,22 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > HCD looks forward to receiving … this letter, please contact Reid ~~Miller, Housing Policy Specialist,~~ **Miller of our staff** at Reid.Miller@hcd.ca.gov.
 
-### Group 14: 173 letters (13%), 2023–2026
+### Group 14: 174 letters (13%), 2021–2025
+
+> Second, jurisdictions that do not meet their housing element requirements may face additional financial and legal ramifications. HCD may notify the California Office of the Attorney General, which may bring suit for violations of Housing Element Law. <N> Further, state law provides for court-imposed penalties for persistent noncompliance, including financial penalties. For example, Government Code section 65585, subdivision (l)(<N>), establishes a minimum fine of $<N> per month, up to $<N> per month. If a jurisdiction remains noncompliant, a court can multiply those penalties by a factor of six. Other potential ramifications could include the loss of local land use authority to a court- appointed agent. <N>
+
+| Variant | Letters | Years |
+|---|---|---|
+| 1 | 101 | 2022–2025 |
+| 2 | 28 | 2021–2023 |
+| 3 | 16 | 2024–2025 |
+| 4 | 14 | 2025–2025 |
+
+How variant 2 differs from variant 1 (~~removed~~, **added**):
+
+> Second, jurisdictions that do not … bring suit for violations of **State** Housing Element Law. Further, ~~state law~~ **statute** provides for court-imposed penalties for persistent noncompliance, including financial penalties. ~~For example,~~ Government Code section 65585, subdivision … per month. If a jurisdiction ~~remains~~ **continues to remain** noncompliant, a court can multiply ~~those~~ **the** penalties ~~by~~ **up to** a factor of six. Other … land use authority to a ~~court- appointed~~ **court-appointed** agent.
+
+### Group 15: 173 letters (13%), 2023–2026
 
 > Government Code section 65585, subdivision (i), grants HCD authority to review any action or failure to act by a local government that it determines is inconsistent with an adopted housing element or Housing Element Law. This includes failure to implement program actions included in the housing element. Failure to implement program actions by the statutory deadline means the <JTYPE> housing element will no longer substantially comply with Housing Element Law, and HCD may revoke its finding of substantial compliance.
 
@@ -181,21 +196,6 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > Government Code section 65585, subdivision … to implement rezone actions in ~~Program~~ **Programs <N> and** <N> by the statutory deadline means the <JTYPE> housing element will no ~~longer substantially comply with Housing Element Law, and HCD may revoke its finding of substantial compliance.~~
-
-### Group 15: 173 letters (13%), 2021–2025
-
-> Second, jurisdictions that do not meet their housing element requirements may face additional financial and legal ramifications. HCD may notify the California Office of the Attorney General, which may bring suit for violations of Housing Element Law. <N> Further, state law provides for court-imposed penalties for persistent noncompliance, including financial penalties. For example, Government Code section 65585, subdivision (l)(<N>), establishes a minimum fine of $<N> per month, up to $<N> per month. If a jurisdiction remains noncompliant, a court can multiply those penalties by a factor of six. Other potential ramifications could include the loss of local land use authority to a court- appointed agent. <N>
-
-| Variant | Letters | Years |
-|---|---|---|
-| 1 | 101 | 2022–2025 |
-| 2 | 28 | 2021–2023 |
-| 3 | 15 | 2024–2025 |
-| 4 | 14 | 2025–2025 |
-
-How variant 2 differs from variant 1 (~~removed~~, **added**):
-
-> Second, jurisdictions that do not … bring suit for violations of **State** Housing Element Law. Further, ~~state law~~ **statute** provides for court-imposed penalties for persistent noncompliance, including financial penalties. ~~For example,~~ Government Code section 65585, subdivision … per month. If a jurisdiction ~~remains~~ **continues to remain** noncompliant, a court can multiply ~~those~~ **the** penalties ~~by~~ **up to** a factor of six. Other … land use authority to a ~~court- appointed~~ **court-appointed** agent.
 
 ### Group 16: 172 letters (13%), 2023–2026
 
@@ -216,11 +216,7 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > Updates to the ADU Handbook (<N>) • Clarifies that ADU Law prohibits deed restrictions on ADUs. A deed restriction would be an “additional standard” and thus cannot be imposed on ADUs (Gov. Code, § 66315). • Clarifies that homeowners’ associations (HOAs), as a third party, cannot influence the approval of an application to create an ADU. Third party reviews by an HOA or their representatives or agents would violate State ADU Law. (Gov. Code, § 66315.) No other local ordinances, policies, or regulations may be applied in the approval or denial of an ADU or junior ADU (JADU) permit application (Gov. Code, § 66317, subd. (c)). • Clarifies that a local agency may not require parking as a condition to permitting a JADU, even when the JADU is converted from an attached garage (Gov. Code, § 66334, subd. (a)).
 
-### Group 18: 155 letters (11%), 2025–2026
-
-> Changes to ADU Law in <N>: • Sunsets a former prohibition on a local agency imposing an owner occupancy requirement on any ADU and instead prohibits a local agency from requiring owner occupancy for an ADU (Gov. Code, § 66315). • Allows a local agency to adopt a local ordinance to allow the separate conveyance of the primary dwelling unit and ADU(s) as condominiums, subject to certain conditions (Gov. Code, §§ 66340-66342).
-
-### Group 19: 155 letters (11%), 2021–2025
+### Group 18: 156 letters (11%), 2021–2025
 
 > <N> For purposes of the Housing Accountability Act, housing for very low-, low-, or moderate-income households is defined as having at least <N> percent of units set aside for low-income residents or <N> percent of units set aside for middle-income residents. (Gov. Code § 65589.5, subd. (h)(<N>).)
 
@@ -229,20 +225,24 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 | 1 | 103 | 2022–2025 |
 | 2 | 13 | 2022–2024 |
 | 3 | 12 | 2024–2025 |
-| 4 | 8 | 2024–2024 |
+| 4 | 9 | 2024–2024 |
 
 How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > ~~<N> For purposes of the Housing Accountability Act, housing for very low-, low-, or moderate-income~~ households is defined as having … aside for middle-income residents. (Gov. ~~Code~~ **Code,** § 65589.5, subd. (h)(<N>).)
 
-### Group 20: 154 letters (11%), 2021–2025
+### Group 19: 155 letters (11%), 2025–2026
+
+> Changes to ADU Law in <N>: • Sunsets a former prohibition on a local agency imposing an owner occupancy requirement on any ADU and instead prohibits a local agency from requiring owner occupancy for an ADU (Gov. Code, § 66315). • Allows a local agency to adopt a local ordinance to allow the separate conveyance of the primary dwelling unit and ADU(s) as condominiums, subject to certain conditions (Gov. Code, §§ 66340-66342).
+
+### Group 20: 155 letters (11%), 2021–2025
 
 > In addition to these legal remedies available in the courts, under the Housing Accountability Act, jurisdictions without a substantially compliant housing element cannot rely on inconsistency with zoning and general plan standards as a basis for denial of a housing project for very low-, low-, or moderate-income households. <N>
 
 | Variant | Letters | Years |
 |---|---|---|
 | 1 | 68 | 2022–2025 |
-| 2 | 48 | 2023–2025 |
+| 2 | 49 | 2023–2025 |
 | 3 | 20 | 2021–2022 |
 | 4 | 7 | 2023–2023 |
 
@@ -292,7 +292,11 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > <N> Gov. Code, § 66326, … Code, § 66326, subd. (b)(<N>)(B). ~~<N> Gov. Code, § 66326, subd. (c)(<N>).~~
 
-### Group 24: 132 letters (10%), 2022–2026
+### Group 24: 133 letters (10%), 2022–2025
+
+> HCD will consider any written response before taking further action authorized by Government Code section 65585, subdivision (j), including referral to the California Office of the Attorney General.
+
+### Group 25: 132 letters (10%), 2022–2026
 
 > The <JTYPE> has two options in response to this letter. <N> The <JTYPE> can either <N>) amend the Ordinance to comply with State ADU Law <N> or <N>) adopt the Ordinance without changes and include findings in its resolution accompanying the Ordinance that explain the reasons the <JTYPE> believes that the Ordinance complies with State ADU Law despite HCD’s findings. <N> If the <JTYPE> fails to take either course of action, or if HCD finds that the newly adopted Ordinance remains out of compliance with State ADU Law despite the <JTYPE> findings and explanations, HCD must notify the <JTYPE> and may notify the California Office of the Attorney General that the <JTYPE> is in violation of State ADU Law. <N>
 
@@ -306,19 +310,15 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > The <JTYPE> has two options … <N> The <JTYPE> can either **<N>)** amend the Ordinance to comply with State ADU Law <N> or **<N>)** adopt the Ordinance without changes and include findings in its resolution ~~adopting~~ **accompanying** the Ordinance that explain the … to take either course of ~~action and bring~~ **action, or if HCD finds that** the **newly adopted** Ordinance ~~into~~ **remains out of** compliance with State ADU ~~Law,~~ **Law despite the <JTYPE> findings and explanations,** HCD must notify the <JTYPE> … of State ADU Law. <N>
 
-### Group 25: 132 letters (10%), 2022–2025
+### Group 26: 123 letters (9%), 2022–2025
 
-> HCD will consider any written response before taking further action authorized by Government Code section 65585, subdivision (j), including referral to the California Office of the Attorney General.
-
-### Group 26: 122 letters (9%), 2022–2025
-
-> Please be aware, pursuant to Government Code section 65588, subdivision (e)(<N>)(C)(iii), a local government that fails to adopt a compliant housing element within one year from the statutory deadline cannot be found in compliance until any rezones necessary to accommodate a shortfall of sites pursuant to Government Code sections 65583, subdivision (c)(<N>)(A), and 65583.2, subdivision (c), are completed.
+> Please be aware, a local government that fails to adopt a compliant housing element within one year from the statutory deadline cannot be found in compliance until any rezones necessary to accommodate a shortfall of sites pursuant to Government Code sections 65583, subdivision (c)(<N>)(A), and 65583.2, subdivision (c), are completed. <N>
 
 | Variant | Letters | Years |
 |---|---|---|
 | 1 | 38 | 2023–2023 |
 | 2 | 18 | 2024–2025 |
-| 3 | 17 | 2024–2025 |
+| 3 | 18 | 2024–2025 |
 | 4 | 17 | 2023–2024 |
 
 How variant 2 differs from variant 1 (~~removed~~, **added**):
@@ -364,7 +364,7 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > Changes to ADU Law in <N>: • Allows ~~a~~ local ~~agency~~ **agencies** to permit the separate conveyance … section 66341 in certain circumstances.
 
-### Group 30: 109 letters (8%), 2022–2026
+### Group 30: 110 letters (8%), 2022–2026
 
 > If you have any questions or would like to discuss the content of this letter, please contact Mary Milner of our staff at mary.milner@hcd.ca.gov.
 
@@ -379,14 +379,14 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > If you have any questions … of this letter, please contact ~~Kevin Hefner~~ **Mary Milner** of our staff at ~~Kevin.Hefner@hcd.ca.gov.~~ **mary.milner@hcd.ca.gov.**
 
-### Group 31: 107 letters (8%), 2022–2026
+### Group 31: 108 letters (8%), 2022–2026
 
 > The 6th cycle planning period for the <JTYPE> of <JUR> is <DATE>, through <DATE>. The <JTYPE> failed to adopt a compliant housing element by its 6th cycle due date of <DATE>, pursuant to Government Code section 65588. HCD records are as follows:
 
 | Variant | Letters | Years |
 |---|---|---|
 | 1 | 58 | 2023–2024 |
-| 2 | 21 | 2025–2026 |
+| 2 | 22 | 2025–2026 |
 | 3 | 8 | 2023–2023 |
 | 4 | 8 | 2022–2023 |
 

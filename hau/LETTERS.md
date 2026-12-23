@@ -1,6 +1,6 @@
 # HCD Technical Assistance and Enforcement Letters
 
-1,424 letters from HCD's Housing Accountability Unit, from the [Technical Assistance and Enforcement Letters Dashboard](https://www.hcd.ca.gov/hau/enforcement-letters). 1,412 have their full text in [`letters/`](letters/). Updated automatically; see [CHANGES.md](CHANGES.md) for what changed in the latest run.
+1,424 letters from HCD's Housing Accountability Unit, from the [Technical Assistance and Enforcement Letters Dashboard](https://www.hcd.ca.gov/hau/enforcement-letters). 1,413 have their full text in [`letters/`](letters/). Updated automatically; see [CHANGES.md](CHANGES.md) for what changed in the latest run.
 
 Search the text with GitHub's search box ("In this repository"), e.g. `65915 path:hau/letters`.
 
@@ -9,8 +9,8 @@ Search the text with GitHub's search box ("In this repository"), e.g. `65915 pat
 | Year | Letters |
 |---|---|
 | [2026](index/2026.md) | 318 |
-| [2025](index/2025.md) | 460 |
-| [2024](index/2024.md) | 278 |
+| [2025](index/2025.md) | 459 |
+| [2024](index/2024.md) | 279 |
 | [2023](index/2023.md) | 184 |
 | [2022](index/2022.md) | 103 |
 | [2021](index/2021.md) | 51 |
