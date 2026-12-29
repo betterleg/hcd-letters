@@ -1,0 +1,21 @@
+{
+  "task": "CSTASK0028064",
+  "case_number": "HAU0004080",
+  "letter_date": "2026-07-29",
+  "jurisdiction": "Ione",
+  "letter_type": "Letter of Inquiry",
+  "housing_laws": "Housing Element Law",
+  "statutes": "65585",
+  "n_statutes": "1",
+  "keywords": "LOI | Programs | housing element implementation | letter of inquiry",
+  "n_keywords": "4",
+  "copy": "PDF",
+  "letter_url": "https://www.hcd.ca.gov/sites/default/files/docs/planning-and-community/HAU/ione-hei-loi-072926.pdf",
+  "hcd_letter": "Ione Letter of Inquiry 07/29/2026",
+  "housing_law": "Housing Element Law",
+  "source_url": "https://www.hcd.ca.gov/sites/default/files/docs/planning-and-community/HAU/ione-hei-loi-072926.pdf",
+  "fetched_from": "dashboard_link",
+  "pdf_bytes": 190487,
+  "text_chars": 10732,
+  "text_empty": false
+}

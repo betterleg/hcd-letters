@@ -1,0 +1,21 @@
+{
+  "task": "CSTASK0028318",
+  "case_number": "HAU0004139",
+  "letter_date": "2026-12-21",
+  "jurisdiction": "Temple City",
+  "letter_type": "Letter of Inquiry",
+  "housing_laws": "Housing Element Law",
+  "statutes": "65580-65589.11",
+  "n_statutes": "1",
+  "keywords": "Temple City, LOI, letter of inquiry, housing element implementation",
+  "n_keywords": "1",
+  "copy": "PDF",
+  "letter_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/98666b733b1917506445e40864e45a7d",
+  "hcd_letter": "Temple City Letter of Inquiry 12/21/2026",
+  "housing_law": "Housing Element Law",
+  "source_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/98666b733b1917506445e40864e45a7d",
+  "fetched_from": "dashboard_link",
+  "pdf_bytes": 184449,
+  "text_chars": 6944,
+  "text_empty": false
+}

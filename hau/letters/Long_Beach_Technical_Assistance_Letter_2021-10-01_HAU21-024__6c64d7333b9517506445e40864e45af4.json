@@ -1,0 +1,21 @@
+{
+  "task": "CSTASK0010679",
+  "case_number": "HAU21-024",
+  "letter_date": "2021-10-01",
+  "jurisdiction": "Long Beach",
+  "letter_type": "Technical Assistance Letter",
+  "housing_laws": "Accessory Dwelling Unit Law | Housing Element Law",
+  "statutes": "65588 | 65589.5 | 66300 | 66310-66342",
+  "n_statutes": "4",
+  "keywords": "Accessory Dwelling Unit Law | Housing Crisis Act of 2019",
+  "n_keywords": "2",
+  "copy": "PDF",
+  "letter_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/6c64d7333b9517506445e40864e45af4",
+  "hcd_letter": "Long Beach Technical Assistance Letter 10/01/2021",
+  "housing_law": "Accessory Dwelling Unit Law, Housing Element Law, Housing Crisis Act of 2019",
+  "source_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/6c64d7333b9517506445e40864e45af4",
+  "fetched_from": "dashboard_link",
+  "pdf_bytes": 196163,
+  "text_chars": 6598,
+  "text_empty": false
+}

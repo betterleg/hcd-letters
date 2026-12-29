@@ -1,0 +1,21 @@
+{
+  "task": "CSTASK0028371",
+  "case_number": "HAU0003793",
+  "letter_date": "2026-12-24",
+  "jurisdiction": "Los Angeles",
+  "letter_type": "SB 79 Ordinance/Alternative Plan Findings Letter",
+  "housing_laws": "Transit Oriented Development Zones (SB 79 of 2025)",
+  "statutes": "65912.157",
+  "n_statutes": "1",
+  "keywords": "SB 79",
+  "n_keywords": "1",
+  "copy": "PDF",
+  "letter_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/e80ea2774711535088b9fbbfe16d4357",
+  "hcd_letter": "Los Angeles SB 79 Ordinance/Alternative Plan Findings Letter 12/24/2026",
+  "housing_law": "Transit Oriented Development Zones (SB 79 of 2025)",
+  "source_url": "https://calhcd.service-now.com/api/cdohm/public_attachment/e80ea2774711535088b9fbbfe16d4357",
+  "fetched_from": "dashboard_link",
+  "pdf_bytes": 198067,
+  "text_chars": 10240,
+  "text_empty": false
+}
