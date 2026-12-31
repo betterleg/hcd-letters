@@ -23,8 +23,8 @@ Tags whose number is in the text but wasn't read as a citation, most frequent fi
 
 | Section | Letters | Example |
 |---|---|---|
-| `66310` | 8 | CSTASK0024806: …ble New Government Code Sections Previous Government Code Sections Article 1. General Provisions 66310 65852.150 (a) 66311 65852.150 (b) 66312 65852.150 (c)… |
 | `66312` | 8 | CSTASK0024806: …ious Government Code Sections Article 1. General Provisions 66310 65852.150 (a) 66311 65852.150 (b) 66312 65852.150 (c) 66313 General Definition Section 65852.2… |
+| `66310` | 8 | CSTASK0024806: …ble New Government Code Sections Previous Government Code Sections Article 1. General Provisions 66310 65852.150 (a) 66311 65852.150 (b) 66312 65852.150 (c)… |
 | `21064.3` | 4 | CSTASK0028045: …hat 5 California Residential Code, § R302. 6 Gov. Code, § 66321, subd. (b)(3). 7 Pub. Res. Code, § 21064.3. 8 The terminal is located at 100 Humboldt Avenue. M… |
 | `21080.66` | 2 | CSTASK0027076: …tar.com/Calendar.aspx#docaccess-eaa2524360b48dbf634bac57ae37e000, PDF page 112. 5 Pub. Res. Code, § 21080.66. 6 PL25-0067 (SA) and PL25-0068 (TTM 20794) Chino P… |
 | `50053` | 2 | CSTASK0022013: …for the lower income density bonus units shall be set at an affordable rent, as defined in Section 50053 of the Health and Safety Code.” 3 Health and Safety C… |
@@ -56,8 +56,8 @@ Tags whose number is in the text but wasn't read as a citation, most frequent fi
 | `66326` | 310 |
 | `66333` | 305 |
 | `66317` | 301 |
-| `66315` | 284 |
 | `66313` | 284 |
+| `66315` | 284 |
 | `65588` | 265 |
 | `66332` | 239 |
 | `66316` | 229 |
@@ -66,11 +66,11 @@ Tags whose number is in the text but wasn't read as a citation, most frequent fi
 | `65915` | 180 |
 | `66334` | 177 |
 | `65852.22` | 167 |
-| `66341` | 161 |
 | `66310` | 161 |
+| `66341` | 161 |
 | `66311.5` | 154 |
-| `66328` | 146 |
 | `66329` | 146 |
+| `66328` | 146 |
 | `CIV 714.3` | 143 |
 | `66333.5` | 141 |
 | `17556` | 141 |
@@ -80,9 +80,9 @@ Tags whose number is in the text but wasn't read as a citation, most frequent fi
 | `17980.12` | 125 |
 | `CIV 4751` | 125 |
 | `66320` | 124 |
-| `CIV 4741` | 121 |
 | `CIV 4740` | 121 |
 | `65852.26` | 121 |
+| `CIV 4741` | 121 |
 | `66322` | 82 |
 | `65583.4` | 68 |
 
@@ -119,16 +119,16 @@ Tags whose number is in the text but wasn't read as a citation, most frequent fi
 | `66333(g)` | 144 |
 | `66314(a)` | 143 |
 | `66329(a)` | 142 |
-| `66311.5(a)` | 141 |
-| `CIV 714.3(b)` | 141 |
 | `66326(d)` | 141 |
+| `CIV 714.3(b)` | 141 |
+| `66311.5(a)` | 141 |
 | `66324(c)` | 127 |
 | `65585(b)` | 127 |
 | `66313(b)` | 125 |
 | `66313(m)` | 123 |
 | `CIV 4740(a)` | 121 |
-| `CIV 4741(a)` | 121 |
 | `66335(2)` | 121 |
+| `CIV 4741(a)` | 121 |
 | `65852.2(e)` | 93 |
 
 ## Most-cited full citations
@@ -142,18 +142,18 @@ Tags whose number is in the text but wasn't read as a citation, most frequent fi
 | `66323(a)(3)(A)` | 205 |
 | `65589.5(d)(6)` | 187 |
 | `65589.5(h)(3)` | 180 |
-| `66323(a)(1)` | 177 |
 | `66314(b)(1)` | 177 |
+| `66323(a)(1)` | 177 |
 | `66326(c)(1)` | 156 |
 | `65589.5(d)(5)` | 152 |
 | `66326(b)(2)(A)` | 152 |
 | `66326(b)(2)(B)` | 151 |
 | `66317(a)(2)(A)` | 148 |
-| `66317(d)(1)` | 143 |
 | `66317(a)(2)(B)` | 143 |
+| `66317(d)(1)` | 143 |
 | `66321(b)(2)(A)` | 142 |
-| `66321(b)(2)(B)` | 141 |
 | `66326(b)(1)` | 141 |
+| `66321(b)(2)(B)` | 141 |
 | `66321(b)(2)` | 138 |
 | `66323(a)(1)(A)` | 134 |
 | `65583(c)(1)(A)` | 130 |
@@ -165,13 +165,13 @@ Tags whose number is in the text but wasn't read as a citation, most frequent fi
 | `65852.2(h)(2)(B)` | 62 |
 | `65852.2(h)(3)(A)` | 62 |
 | `65585(i)(1)(B)` | 58 |
-| `65589.5(f)(6)` | 54 |
 | `65585(i)(1)(C)` | 54 |
+| `65589.5(f)(6)` | 54 |
 | `66321(b)(4)` | 52 |
 | `66323(a)(4)` | 50 |
-| `66323(a)(3)` | 45 |
 | `65852.2(c)(2)(C)` | 45 |
+| `66323(a)(3)` | 45 |
 | `65852.2(e)(1)` | 45 |
 | `66314(d)(12)` | 44 |
 | `65588(e)(4)(C)` | 44 |
-| `66323(a)(2)` | 40 |
+| `65589.5(h)(11)` | 40 |
