@@ -1,6 +1,6 @@
 # Standard language in HCD's HAU letters
 
-From 1,364 letters with text and 20,400 paragraphs of 20+ words, by `scripts/letter_patterns.py`. Names, dates and numbers are replaced with <JUR>, <DATE> and <N> so letters to different places compare as equal. A *group* is paragraphs that share at least half their 5-word phrases; a *variant* is a tighter group (85%) inside it. Groups in fewer than 25 letters are left out. Data: [`patterns.csv`](patterns.csv).
+From 1,367 letters with text and 20,430 paragraphs of 20+ words, by `scripts/letter_patterns.py`. Names, dates and numbers are replaced with <JUR>, <DATE> and <N> so letters to different places compare as equal. A *group* is paragraphs that share at least half their 5-word phrases; a *variant* is a tighter group (85%) inside it. Groups in fewer than 25 letters are left out. Data: [`patterns.csv`](patterns.csv).
 
 ## Recurring headings
 
@@ -55,21 +55,21 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > Thank you for submitting the … these findings no later than ~~<DATE>.~~ **<DATE>, with a plan to either amend the current ordinance or adopt a resolution with findings. <N> Responses should be submitted formally on agency letterhead.**
 
-### Group 4: 194 letters (14%), 2025–2026
+### Group 4: 195 letters (14%), 2025–2026
 
 > HCD requests a response by <DATE> with either (<N>) a description of how the ADU ordinance continues to comply with State ADU Law despite the changes to the law, or (<N>) a plan and timeline to either repeal the current ordinance or adopt an amended, compliant ordinance and submit it to HCD for review.
 
-### Group 5: 193 letters (14%), 2025–2026
+### Group 5: 194 letters (14%), 2025–2026
 
 > The most recent ADU ordinance on file for the <JTYPE> of <JUR> with the California Department of Housing and Community Development (HCD) is from 2023. Given the numerous changes to State ADU Law since the adoption of the ordinance, the ordinance may be outdated and out of compliance with State ADU Law. If HCD’s records are incorrect, and a new ordinance has been adopted, please submit it to the ADU Portal for HCD’s review.
 
-### Group 6: 193 letters (14%), 2025–2026
+### Group 6: 194 letters (14%), 2025–2026
 
 > Below are the changes to State ADU Law that have occurred in recent years and may warrant an update to the <JTYPE> of <JUR> ADU ordinance:
 
 | Variant | Letters | Years |
 |---|---|---|
-| 1 | 126 | 2025–2026 |
+| 1 | 127 | 2025–2026 |
 | 2 | 36 | 2025–2025 |
 | 3 | 20 | 2025–2026 |
 
@@ -77,14 +77,14 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > Below are the changes to … an update to the <JTYPE> ~~of <JUR>~~ ADU ordinance:
 
-### Group 7: 193 letters (14%), 2025–2026
+### Group 7: 194 letters (14%), 2025–2026
 
 > met, including that the primary dwelling was substantially damaged or destroyed by an event referenced in the state of emergency proclamation (Gov. Code, § 66328). • Creates an exception to areas that fall under the California Coastal Act by requiring a local government or the Coastal Commission, as specified, to either approve or deny a coastal development permit application for an ADU within <N> days of receiving a completed application (Gov. Code, § 66329, subd. (a).) • Specifies that no reimbursement is required for school service charges, fees, or assessments sufficient to pay for the program or level of service within the meaning of Government Code section <N> (Gov. Code, § 66329). • Specifies that reasonable restrictions in covenants, restrictions, and conditions, as described in the Civil Code, shall not include any fees or other financial requirements (Civil Code, § <N>, subd. (b)). Changes to ADU Law in <N>: • SB <N> (Chapter <N> Statutes of <N>) made changes to the numbering of the sections of the Government Code for State ADU and JADU Laws. • Prohibits a local agency from denying a permit for an unpermitted ADU or JADU that was constructed before <DATE>, for building code violations, unless the local agency makes a finding that correcting the violation is necessary to comply with conditions that would otherwise deem a building substandard (Gov. Code, § 66332, subds. (a)-(c)). • Defines “livable space” as a space in a dwelling intended for human habitation, as the term appears in Government Code sections 66313, subdivision (e), and 66323, subdivision (a)(<N>)(A). • Provides that uncovered, off-street parking spaces demolished in conjunction with the construction of an ADU do not need to be replaced (Gov. Code, § 66314, subd. (d)(<N>)). • Changes the allowable number of detached ADUs on a lot with an existing multifamily dwelling to eight detached ADUs, provided that the number of ADUs does not exceed the number of existing units on the lot (Gov. Code, § 66323, subd. (a)(<N>)(A)(ii)). • Prohibits a local agency from imposing any objective development standards on 66323 Units that are not authorized by the provisions of Government Code section 66323, subdivision (a) (Gov. Code, § 66323, subd. (b)). Changes to ADU Law in <N>: • Sunsets a former prohibition on a local agency imposing an owner occupancy requirement on any ADU and instead prohibits a local agency from requiring owner occupancy for an ADU (Gov. Code, § 66315).
 
 | Variant | Letters | Years |
 |---|---|---|
 | 1 | 65 | 2025–2026 |
-| 2 | 54 | 2025–2026 |
+| 2 | 55 | 2025–2026 |
 | 3 | 37 | 2026–2026 |
 | 4 | 37 | 2025–2026 |
 
@@ -92,7 +92,7 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > Changes to ADU Law in … Code, § 66314, subd. (d)(<N>)). **• Changes the allowable number of detached ADUs on a lot with an existing multifamily dwelling to eight detached ADUs, provided that the number of ADUs does not exceed the number of existing units on the lot (Gov. Code, § 66323, subd. (a)(<N>)(A)(ii)). • Prohibits a local agency from imposing any objective development standards on 66323 Units that are not authorized by the provisions of Government Code section 66323, subdivision (a) (Gov. Code, § 66323, subd. (b)).**
 
-### Group 8: 193 letters (14%), 2025–2026
+### Group 8: 194 letters (14%), 2025–2026
 
 > If an existing ADU ordinance fails to meet the requirements of State ADU Law, the ordinance is “null and void” and the local jurisdiction must apply the standards set forth in State ADU Law until it adopts an ordinance that complies with state law (Gov. Code, § 66316). HCD recommends that a local jurisdiction with a noncompliant ADU ordinance repeal the ordinance to provide clarity for ADU applicants who may otherwise rely on the outdated ordinance.
 
@@ -139,7 +139,7 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > Various consequences may apply if … housing element in compliance with **State** Housing Element Law, including ineligibility … application of the “builder’s remedy.” ~~<N>~~ **(Gov. Code, §§ 65585, subds. (j), (l)(<N>), (i), 65589.5, subd. (d)(<N>).)**
 
-### Group 12: 176 letters (13%), 2023–2026
+### Group 12: 177 letters (13%), 2023–2026
 
 > Please provide a written response to this inquiry by <DATE>. If you have any questions or would like to discuss the content of this letter, please contact Stephanie Chan at stephanie.chan@hcd.ca.gov.
 
@@ -182,7 +182,7 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > Government Code section 65585, subdivision … to implement rezone actions in ~~Program~~ **Programs <N> and** <N> by the statutory deadline means the <JTYPE> housing element will no ~~longer substantially comply with Housing Element Law, and HCD may revoke its finding of substantial compliance.~~
 
-### Group 15: 174 letters (13%), 2023–2026
+### Group 15: 175 letters (13%), 2023–2026
 
 > HCD understands the <JTYPE> has many commitments and recognizes the challenges of implementation. HCD will consider any written response before taking further action authorized by Government Code section 65585, subdivision (i), including issuance of a Corrective Action Letter and removal of HCD’s finding of housing element compliance.
 
@@ -212,11 +212,15 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > Second, jurisdictions that do not … bring suit for violations of **State** Housing Element Law. Further, ~~state law~~ **statute** provides for court-imposed penalties for persistent noncompliance, including financial penalties. ~~For example,~~ Government Code section 65585, subdivision … per month. If a jurisdiction ~~remains~~ **continues to remain** noncompliant, a court can multiply ~~those~~ **the** penalties ~~by~~ **up to** a factor of six. Other … land use authority to a ~~court- appointed~~ **court-appointed** agent.
 
-### Group 17: 156 letters (11%), 2025–2026
+### Group 17: 157 letters (11%), 2025–2026
 
 > Updates to the ADU Handbook (<N>) • Clarifies that ADU Law prohibits deed restrictions on ADUs. A deed restriction would be an “additional standard” and thus cannot be imposed on ADUs (Gov. Code, § 66315). • Clarifies that homeowners’ associations (HOAs), as a third party, cannot influence the approval of an application to create an ADU. Third party reviews by an HOA or their representatives or agents would violate State ADU Law. (Gov. Code, § 66315.) No other local ordinances, policies, or regulations may be applied in the approval or denial of an ADU or junior ADU (JADU) permit application (Gov. Code, § 66317, subd. (c)). • Clarifies that a local agency may not require parking as a condition to permitting a JADU, even when the JADU is converted from an attached garage (Gov. Code, § 66334, subd. (a)).
 
-### Group 18: 156 letters (11%), 2021–2025
+### Group 18: 156 letters (11%), 2025–2026
+
+> Changes to ADU Law in <N>: • Sunsets a former prohibition on a local agency imposing an owner occupancy requirement on any ADU and instead prohibits a local agency from requiring owner occupancy for an ADU (Gov. Code, § 66315). • Allows a local agency to adopt a local ordinance to allow the separate conveyance of the primary dwelling unit and ADU(s) as condominiums, subject to certain conditions (Gov. Code, §§ 66340-66342).
+
+### Group 19: 156 letters (11%), 2021–2025
 
 > <N> For purposes of the Housing Accountability Act, housing for very low-, low-, or moderate-income households is defined as having at least <N> percent of units set aside for low-income residents or <N> percent of units set aside for middle-income residents. (Gov. Code § 65589.5, subd. (h)(<N>).)
 
@@ -231,7 +235,7 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > ~~<N> For purposes of the Housing Accountability Act, housing for very low-, low-, or moderate-income~~ households is defined as having … aside for middle-income residents. (Gov. ~~Code~~ **Code,** § 65589.5, subd. (h)(<N>).)
 
-### Group 19: 155 letters (11%), 2024–2026
+### Group 20: 155 letters (11%), 2024–2026
 
 > The purpose of this letter is to inquire about the status of the <JTYPE> of <JUR> (<JTYPE>) 6th Cycle Housing Element Implementation Programs pursuant to Government Code section 65585, subdivision (i). The California Department of Housing and Community Development (HCD) sent the <JTYPE> a letter on <DATE>, finding the <JTYPE> housing element in substantial compliance with Housing Element Law. <N> This was based on, among other reasons, the <JTYPE> commitment to implement programs according to specific timelines.
 
@@ -244,10 +248,6 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > The purpose of this letter … the <JTYPE> of <JUR> (<JTYPE>) **implementation of** 6th Cycle Housing Element ~~Implementation~~ Programs pursuant to Government Code … the <JTYPE> a letter on ~~<DATE>~~ **<DATE>,** finding the <JTYPE> housing element … among other reasons, the <JTYPE> ~~responsibility~~ **commitment** to ~~complete~~ **implement** Programs according to ~~timeline commitments.~~ **specific timelines.**
-
-### Group 20: 155 letters (11%), 2025–2026
-
-> Changes to ADU Law in <N>: • Sunsets a former prohibition on a local agency imposing an owner occupancy requirement on any ADU and instead prohibits a local agency from requiring owner occupancy for an ADU (Gov. Code, § 66315). • Allows a local agency to adopt a local ordinance to allow the separate conveyance of the primary dwelling unit and ADU(s) as condominiums, subject to certain conditions (Gov. Code, §§ 66340-66342).
 
 ### Group 21: 155 letters (11%), 2021–2025
 
@@ -325,40 +325,40 @@ How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > Please ~~note,~~ **be aware,** pursuant to ~~Assembly Bill <N> (Chapter <N> Statutes of <N>),~~ **Government Code section 65588, subdivision (e)(<N>)(C)(iii),** a ~~jurisdiction~~ **local government** that fails to adopt a … accommodate a shortfall of sites **pursuant to Government Code sections 65583, subdivision (c)(<N>)(A), and 65583.2, subdivision (c),** are completed. ~~(Gov. Code, § 65583, subd. (c)(<N>)(A), Gov. Code, § 65583.2, subd. (c).)~~
 
-### Group 27: 119 letters (9%), 2025–2026
+### Group 27: 120 letters (9%), 2025–2026
 
 > Changes to ADU Law in <N>: • Requires that an application for the creation of an ADU or JADU is deemed approved (not just subject to ministerial approval) if the local agency has not approved or denied the completed application within <N> days (Gov. Code, § 66317, subd. (a)). • Requires ministerial approval of an application for a building permit within a residential or mixed-use zone to create one ADU and one JADU per lot (not one or the other), within the proposed or existing single-family dwelling, if certain conditions are met (Gov. Code, § 66323, subd. (a)(<N>)(A)). • Allows for rental or leasing of a separate interest ADU or JADU in a common interest development, notwithstanding governing documents that otherwise appear to prohibit renting or leasing of a unit, and without regard to the date of the governing documents (Civ. Code, §§ <N> subd. (a); <N> subd. (a)). • Allows a homeowner to create “any of the following”: one converted or attached ADU; one detached, new construction ADU; and one JADU (Gov. Code, § 66323, subds. (a)(<N>)-(<N>)). More information can be found in HCD’s <N> ADU Handbook.
 
 | Variant | Letters | Years |
 |---|---|---|
 | 1 | 66 | 2025–2026 |
-| 2 | 53 | 2025–2026 |
+| 2 | 54 | 2025–2026 |
 
 How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > ~~Changes to ADU Law in <N>: • Requires that an application for the creation of an ADU or JADU is deemed approved (not just subject to ministerial approval) if the local agency has not approved or denied the completed application within <N> days (Gov. Code, § 66317, subd. (a)).~~ • Requires ministerial approval of … in HCD’s <N> ADU Handbook.
 
-### Group 28: 119 letters (9%), 2025–2026
+### Group 28: 120 letters (9%), 2025–2026
 
 > Changes to ADU Law in <N>: • Prohibits a local agency from including requirements on minimum lot size in development standards for ADUs (Gov. Code, § 66314, subd. (b)(<N>)). • Allows a local agency to designate areas where ADUs may be located based on the adequacy of water and sewer services, as well as on impacts on traffic flow and public safety (Gov. Code, § 66314, subd. (a)). • Eliminates all owner occupancy requirements by a local agency for ADUs approved between <DATE>, and <DATE> (Gov. Code, § 66315). • Prohibits a local agency from establishing a maximum size of an ADU of less than <N> square feet, or <N> square feet if the ADU contains more than one bedroom and requires approval of a permit to build an ADU of up to <N> square feet (Gov. Code, § 66321, subds. (b)(<N>), (b)(<N>)). • Prohibits a local agency from requiring replacement of off-street parking spaces for ADUs created through the conversion of a garage, carport, or covered parking structure (Gov. Code, § 66314, subd. (d)(<N>)). • Reduces the maximum ADU and JADU application review time from <N> days to <N> days (Gov. Code, §§ 66317, subd. (a); 66335, subd. (<N>)). • Clarifies that “public transit” includes various means of transportation that charge set fees, run on fixed routes, and are available to the public (Gov. Code, § 66313, subd. (m)). • Adds impact fee exemptions and limitations based on the size of the ADU. ADUs up to <N> square feet are exempt from impact fees, and ADUs that are <N> square feet or larger may be charged impact fees but those fees must be proportional in size (by square foot) to fees charged for the primary dwelling unit (Gov. Code, § 66324, subd. (c)(<N>)). • Defines of an “accessory structure” to mean a structure that is accessory and incidental to a dwelling on the same lot (Gov. Code, § 66313, subd. (b)). • Permits JADUs even where a local agency has not adopted an ordinance expressly authorizing them (Gov. Code, § 66320). • Allows for a permitted JADU to be constructed within the walls of the proposed or existing single-family residence and eliminates the required inclusion of an existing bedroom and an interior entry into the single-family residence (Gov. Code, § 66333, subd. (d)). • Requires, upon application and approval, a local agency to delay enforcement against a qualifying substandard ADU for five years to allow the owner to correct the violation, so long as the violation is not a health and safety issue, as determined by the enforcement agency (Gov. Code, § 66331; HSC, § <N>).
 
 | Variant | Letters | Years |
 |---|---|---|
 | 1 | 66 | 2025–2026 |
-| 2 | 53 | 2025–2026 |
+| 2 | 54 | 2025–2026 |
 
 How variant 2 differs from variant 1 (~~removed~~, **added**):
 
 > Changes to ADU Law in <N>: • Prohibits ~~a~~ local ~~agency~~ **agencies** from including requirements on minimum … 66314, subd. (b)(<N>)). • Allows ~~a~~ local ~~agency~~ **agencies** to designate areas where ADUs … all owner occupancy requirements by ~~a~~ local ~~agency~~ **agencies** for ADUs approved between <DATE>, … larger may be charged impact ~~fees~~ **fees,** but those fees must be … Code, § 66313, subd. (b)). ~~• Permits JADUs even where a local agency has not adopted an ordinance expressly authorizing them (Gov. Code, § 66320). • Allows for a permitted JADU to be constructed within the walls of the proposed or existing single-family residence and eliminates the required inclusion of an existing bedroom and an interior entry into the single-family residence (Gov. Code, § 66333, subd. (d)). • Requires, upon application and approval, a local agency to delay enforcement against a qualifying substandard ADU for five years to allow the owner to correct the violation, so long as the violation is not a health and safety issue, as determined by the enforcement agency (Gov. Code, § 66331; HSC, § <N>).~~
 
-### Group 29: 118 letters (9%), 2025–2026
+### Group 29: 119 letters (9%), 2025–2026
 
 > Changes to ADU Law in <N>: • Allows a local agency to permit the separate conveyance of ADUs from the primary dwelling under Government Code section 66341 in certain circumstances.
 
 | Variant | Letters | Years |
 |---|---|---|
 | 1 | 65 | 2025–2026 |
-| 2 | 53 | 2025–2026 |
+| 2 | 54 | 2025–2026 |
 
 How variant 2 differs from variant 1 (~~removed~~, **added**):
 
